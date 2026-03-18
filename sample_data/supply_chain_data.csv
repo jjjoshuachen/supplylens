@@ -1,0 +1,501 @@
+order_id,order_date,supplier_name,supplier_country,product_category,shipping_route,planned_lead_time_days,actual_lead_time_days,delay_days,order_value_usd,quantity_units,defect_rate_pct,risk_event,on_time_delivery,freight_cost_usd
+ORD-20240001,2024-12-14,Guangzhou Container Corp.,China,Logistics,Santos → Antwerp,28,28,0,32295.48,516,0.75,None,1,1938.82
+ORD-20240002,2024-05-10,Rotterdam Port Services,Netherlands,Logistics,Istanbul → Piraeus → Marseille,35,52,17,7225.75,2483,0.57,Port Congestion,0,414.63
+ORD-20240003,2024-02-18,Michigan Auto Components,USA,Automotive,Guangzhou → Suez → Rotterdam,40,40,0,13178.54,1025,0.43,None,1,671.44
+ORD-20240004,2024-08-31,Tamil Nadu Textiles Ltd.,India,Textiles,Ho Chi Minh → Singapore → Rotterdam,16,16,0,218671.42,2485,0.85,None,1,14145.3
+ORD-20240005,2024-12-05,Seoul Semiconductor Inc.,South Korea,Electronics,Busan → Los Angeles,41,46,5,48902.57,825,1.21,Equipment Failure,0,2838.99
+ORD-20240006,2024-04-15,Michigan Auto Components,USA,Automotive,Tokyo → Long Beach,17,36,19,5089.77,211,1.15,Customs Delay,0,485.84
+ORD-20240007,2024-09-08,Rotterdam Port Services,Netherlands,Logistics,Ho Chi Minh → Singapore → Rotterdam,53,53,0,30217.7,4937,1.62,None,1,1876.75
+ORD-20240008,2024-06-05,Ho Chi Minh Manufacturing,Vietnam,Textiles,Guangzhou → Suez → Rotterdam,28,29,1,9776.08,1545,1.11,Customs Delay,1,305.67
+ORD-20240009,2024-06-11,Tamil Nadu Textiles Ltd.,India,Textiles,Shanghai → Rotterdam,48,48,0,10423.59,3149,0.97,None,1,623.13
+ORD-20240010,2024-03-02,Guangzhou Container Corp.,China,Logistics,Ho Chi Minh → Singapore → Rotterdam,37,38,1,3330.95,1620,1.12,None,1,241.49
+ORD-20240011,2024-09-13,Osaka Advanced Materials,Japan,Electronics,Mumbai → Felixstowe,18,28,10,949.85,1534,1.21,Demand Surge,0,45.74
+ORD-20240012,2024-02-21,Guangzhou Container Corp.,China,Logistics,Shanghai → Rotterdam,45,45,0,6414.15,1728,0.41,None,1,236.86
+ORD-20240013,2024-03-26,Helsinki Nordic Parts Oy,Finland,Machinery,Mumbai → Felixstowe,41,42,1,40204.65,2743,1.38,None,1,2858.07
+ORD-20240014,2024-10-12,Ho Chi Minh Manufacturing,Vietnam,Textiles,Santos → Antwerp,24,25,1,9485.66,1356,2.01,Supplier Quality Issue,1,649.2
+ORD-20240015,2024-09-15,São Paulo Chemicals S.A.,Brazil,Chemicals,Guangzhou → Suez → Rotterdam,52,61,9,13703.14,4829,0.66,Customs Delay,0,712.17
+ORD-20240016,2024-06-08,Helsinki Nordic Parts Oy,Finland,Machinery,Tokyo → Long Beach,45,53,8,21541.55,1686,0.0,Demand Surge,0,1198.48
+ORD-20240017,2024-01-02,Shenzhen ElectroParts Co.,China,Electronics,Shanghai → Rotterdam,15,20,5,123034.32,1757,1.33,Geopolitical Tension,0,8649.37
+ORD-20240018,2024-11-19,Michigan Auto Components,USA,Automotive,Ho Chi Minh → Singapore → Rotterdam,24,31,7,118581.19,247,0.4,Supplier Quality Issue,0,7813.81
+ORD-20240019,2024-05-03,Shenzhen ElectroParts Co.,China,Electronics,Guangzhou → Suez → Rotterdam,19,19,0,61636.15,1419,0.02,None,1,5428.02
+ORD-20240020,2024-05-07,São Paulo Chemicals S.A.,Brazil,Chemicals,Guangzhou → Suez → Rotterdam,52,52,0,13822.91,4111,0.36,None,1,1280.29
+ORD-20240021,2024-04-21,Guangzhou Container Corp.,China,Logistics,Helsinki → Stockholm → Hamburg,15,15,0,40211.79,4140,0.5,None,1,3740.99
+ORD-20240022,2024-05-31,Tamil Nadu Textiles Ltd.,India,Textiles,Santos → Antwerp,46,46,0,28898.53,3233,1.22,None,1,1130.87
+ORD-20240023,2024-12-14,Tamil Nadu Textiles Ltd.,India,Textiles,Guangzhou → Suez → Rotterdam,31,40,9,26391.33,4117,0.79,Customs Delay,0,2483.32
+ORD-20240024,2024-10-30,Shenzhen ElectroParts Co.,China,Electronics,Busan → Los Angeles,33,42,9,59069.63,4605,5.35,Supplier Quality Issue,0,4477.08
+ORD-20240025,2024-01-22,Michigan Auto Components,USA,Automotive,Ho Chi Minh → Singapore → Rotterdam,59,81,22,30700.34,275,1.21,Demand Surge,0,1888.29
+ORD-20240026,2024-11-12,Shenzhen ElectroParts Co.,China,Electronics,Shanghai → Rotterdam,32,40,8,21722.42,1119,0.9,Demand Surge,0,2440.25
+ORD-20240027,2024-02-06,Tamil Nadu Textiles Ltd.,India,Textiles,Guangzhou → Suez → Rotterdam,37,44,7,7048.55,1234,1.6,Supplier Quality Issue,0,412.5
+ORD-20240028,2024-08-10,Bavaria Precision GmbH,Germany,Machinery,Guangzhou → Suez → Rotterdam,16,22,6,4597.02,2587,0.42,Demand Surge,0,500.91
+ORD-20240029,2024-10-25,Shenzhen ElectroParts Co.,China,Electronics,Istanbul → Piraeus → Marseille,52,69,17,48443.66,3000,0.08,Weather Disruption,0,3639.89
+ORD-20240030,2024-09-20,São Paulo Chemicals S.A.,Brazil,Chemicals,Shanghai → Rotterdam,59,59,0,54762.62,4979,1.74,None,1,3260.22
+ORD-20240031,2024-11-09,Seoul Semiconductor Inc.,South Korea,Electronics,Tokyo → Long Beach,35,43,8,9789.19,2541,1.28,Weather Disruption,0,532.91
+ORD-20240032,2024-04-12,Ho Chi Minh Manufacturing,Vietnam,Textiles,Busan → Los Angeles,17,17,0,14052.76,4414,0.15,None,1,1647.8
+ORD-20240033,2024-05-24,Seoul Semiconductor Inc.,South Korea,Electronics,Mumbai → Felixstowe,32,37,5,186754.33,1714,0.46,Equipment Failure,0,8515.34
+ORD-20240034,2024-04-05,Shenzhen ElectroParts Co.,China,Electronics,Shenzhen → Hamburg,38,38,0,159790.87,2344,0.84,None,1,7075.25
+ORD-20240035,2024-10-11,Michigan Auto Components,USA,Automotive,Guangzhou → Suez → Rotterdam,27,34,7,10813.39,3109,1.15,Port Congestion,0,661.43
+ORD-20240036,2024-09-06,Osaka Advanced Materials,Japan,Electronics,Ho Chi Minh → Singapore → Rotterdam,23,24,1,14923.99,3780,1.06,None,1,1123.51
+ORD-20240037,2024-11-20,Shenzhen ElectroParts Co.,China,Electronics,Istanbul → Piraeus → Marseille,58,60,2,23950.93,3596,0.61,Customs Delay,0,2445.04
+ORD-20240038,2024-06-11,Ho Chi Minh Manufacturing,Vietnam,Textiles,Shenzhen → Hamburg,46,54,8,86199.61,3963,1.02,Equipment Failure,0,4189.44
+ORD-20240039,2024-09-09,Ho Chi Minh Manufacturing,Vietnam,Textiles,Shenzhen → Hamburg,48,58,10,10859.14,3317,3.77,Supplier Quality Issue,0,1002.95
+ORD-20240040,2024-08-04,Bavaria Precision GmbH,Germany,Machinery,Istanbul → Piraeus → Marseille,34,34,0,116713.75,3017,0.0,None,1,11657.04
+ORD-20240041,2024-07-08,Rotterdam Port Services,Netherlands,Logistics,Ho Chi Minh → Singapore → Rotterdam,45,45,0,141978.62,2964,0.58,None,1,5577.08
+ORD-20240042,2024-03-02,Shenzhen ElectroParts Co.,China,Electronics,Shanghai → Rotterdam,33,34,1,15179.18,445,1.0,None,1,1379.93
+ORD-20240043,2024-05-23,São Paulo Chemicals S.A.,Brazil,Chemicals,Mumbai → Felixstowe,18,25,7,18969.16,3686,1.11,Weather Disruption,0,724.78
+ORD-20240044,2024-08-10,Seoul Semiconductor Inc.,South Korea,Electronics,Helsinki → Stockholm → Hamburg,18,19,1,194152.63,4896,1.0,None,1,8323.18
+ORD-20240045,2024-09-09,Seoul Semiconductor Inc.,South Korea,Electronics,Helsinki → Stockholm → Hamburg,51,63,12,63795.78,1267,0.68,Port Congestion,0,2380.95
+ORD-20240046,2024-12-04,Osaka Advanced Materials,Japan,Electronics,Tokyo → Long Beach,21,34,13,31190.2,1374,0.71,Geopolitical Tension,0,3050.53
+ORD-20240047,2024-12-29,Michigan Auto Components,USA,Automotive,Mumbai → Felixstowe,52,91,39,3282.12,4899,0.59,Geopolitical Tension,0,236.9
+ORD-20240048,2024-11-12,Seoul Semiconductor Inc.,South Korea,Electronics,Santos → Antwerp,54,54,0,54933.92,554,0.08,None,1,5942.42
+ORD-20240049,2024-05-13,Michigan Auto Components,USA,Automotive,Busan → Los Angeles,57,57,0,2261.77,4225,1.1,None,1,175.27
+ORD-20240050,2024-06-12,Helsinki Nordic Parts Oy,Finland,Machinery,Busan → Los Angeles,48,48,0,6901.31,3634,1.4,None,1,766.76
+ORD-20240051,2024-08-11,Istanbul Trading House,Turkey,Textiles,Helsinki → Stockholm → Hamburg,29,32,3,304907.44,1195,0.4,None,0,14309.58
+ORD-20240052,2024-07-04,Seoul Semiconductor Inc.,South Korea,Electronics,Istanbul → Piraeus → Marseille,41,79,38,12162.68,2558,0.78,Port Congestion,0,1114.42
+ORD-20240053,2024-03-22,Tamil Nadu Textiles Ltd.,India,Textiles,Tokyo → Long Beach,18,19,1,18793.02,1065,1.39,None,1,2233.64
+ORD-20240054,2024-10-08,Shenzhen ElectroParts Co.,China,Electronics,Busan → Los Angeles,38,38,0,30661.47,1683,0.94,None,1,1021.46
+ORD-20240055,2024-11-06,Shenzhen ElectroParts Co.,China,Electronics,Busan → Los Angeles,19,22,3,28862.04,1510,1.6,None,0,2832.44
+ORD-20240056,2024-03-25,Tamil Nadu Textiles Ltd.,India,Textiles,Shanghai → Rotterdam,27,33,6,45309.17,766,0.97,Customs Delay,0,4446.19
+ORD-20240057,2024-02-08,Bavaria Precision GmbH,Germany,Machinery,Istanbul → Piraeus → Marseille,39,48,9,16163.61,4012,1.27,Labor Strike,0,1893.04
+ORD-20240058,2024-04-21,Helsinki Nordic Parts Oy,Finland,Machinery,Guangzhou → Suez → Rotterdam,36,36,0,131512.11,4580,1.24,None,1,14635.14
+ORD-20240059,2024-10-20,Ho Chi Minh Manufacturing,Vietnam,Textiles,Shenzhen → Hamburg,47,47,0,25328.69,2067,0.9,None,1,2546.26
+ORD-20240060,2024-04-15,Ho Chi Minh Manufacturing,Vietnam,Textiles,Ho Chi Minh → Singapore → Rotterdam,30,30,0,2852.47,3081,0.77,None,1,97.35
+ORD-20240061,2024-07-23,Michigan Auto Components,USA,Automotive,Busan → Los Angeles,56,59,3,365993.28,3495,0.25,Demand Surge,0,33960.55
+ORD-20240062,2024-07-02,São Paulo Chemicals S.A.,Brazil,Chemicals,Istanbul → Piraeus → Marseille,38,42,4,15014.44,2019,0.12,None,0,1560.92
+ORD-20240063,2024-11-12,Bavaria Precision GmbH,Germany,Machinery,Helsinki → Stockholm → Hamburg,35,38,3,40333.12,573,0.52,Port Congestion,0,3037.39
+ORD-20240064,2024-10-08,Helsinki Nordic Parts Oy,Finland,Machinery,Guangzhou → Suez → Rotterdam,35,59,24,5231.99,4193,0.74,Port Congestion,0,536.58
+ORD-20240065,2024-09-09,Shenzhen ElectroParts Co.,China,Electronics,Mumbai → Felixstowe,28,72,44,16896.07,4173,0.49,Regulatory Change,0,1643.52
+ORD-20240066,2024-01-07,Helsinki Nordic Parts Oy,Finland,Machinery,Istanbul → Piraeus → Marseille,16,16,0,500000.0,3395,1.36,None,1,35133.56
+ORD-20240067,2024-01-15,Tamil Nadu Textiles Ltd.,India,Textiles,Mumbai → Felixstowe,38,38,0,4678.61,1346,0.48,None,1,190.79
+ORD-20240068,2024-01-25,Shenzhen ElectroParts Co.,China,Electronics,Santos → Antwerp,17,24,7,6015.79,2208,4.84,Supplier Quality Issue,0,482.45
+ORD-20240069,2024-08-23,Rotterdam Port Services,Netherlands,Logistics,Shanghai → Rotterdam,32,44,12,42906.06,1811,0.79,Geopolitical Tension,0,2562.84
+ORD-20240070,2024-05-29,Istanbul Trading House,Turkey,Textiles,Shanghai → Rotterdam,34,39,5,3085.31,3471,0.5,Customs Delay,0,140.7
+ORD-20240071,2024-09-03,Guangzhou Container Corp.,China,Logistics,Guangzhou → Suez → Rotterdam,16,30,14,7810.4,969,0.68,Regulatory Change,0,915.79
+ORD-20240072,2024-04-27,São Paulo Chemicals S.A.,Brazil,Chemicals,Tokyo → Long Beach,43,49,6,7412.5,4339,1.82,Customs Delay,0,409.16
+ORD-20240073,2024-11-21,Ho Chi Minh Manufacturing,Vietnam,Textiles,Busan → Los Angeles,39,42,3,153819.42,4677,1.81,Supplier Quality Issue,0,13067.85
+ORD-20240074,2024-05-18,Michigan Auto Components,USA,Automotive,Busan → Los Angeles,49,59,10,15243.99,4835,5.6,Supplier Quality Issue,0,1210.42
+ORD-20240075,2024-05-09,Bavaria Precision GmbH,Germany,Machinery,Istanbul → Piraeus → Marseille,33,44,11,2134.68,2874,0.44,Weather Disruption,0,143.16
+ORD-20240076,2024-11-13,Shenzhen ElectroParts Co.,China,Electronics,Busan → Los Angeles,57,102,45,408651.38,2685,1.13,Geopolitical Tension,0,38798.87
+ORD-20240077,2024-09-23,Ho Chi Minh Manufacturing,Vietnam,Textiles,Istanbul → Piraeus → Marseille,54,54,0,40919.0,2948,1.04,None,1,3677.3
+ORD-20240078,2024-03-29,Seoul Semiconductor Inc.,South Korea,Electronics,Santos → Antwerp,58,69,11,29739.42,4720,1.2,Demand Surge,0,2237.74
+ORD-20240079,2024-08-12,Istanbul Trading House,Turkey,Textiles,Shanghai → Rotterdam,15,50,35,1412.51,2676,1.52,Regulatory Change,0,122.17
+ORD-20240080,2024-01-15,Rotterdam Port Services,Netherlands,Logistics,Helsinki → Stockholm → Hamburg,42,56,14,12272.62,1170,1.0,Labor Strike,0,1149.06
+ORD-20240081,2024-10-15,Helsinki Nordic Parts Oy,Finland,Machinery,Ho Chi Minh → Singapore → Rotterdam,17,27,10,13527.37,4960,0.93,Demand Surge,0,1436.35
+ORD-20240082,2024-07-02,Rotterdam Port Services,Netherlands,Logistics,Santos → Antwerp,28,28,0,11348.32,2941,1.47,None,1,1071.92
+ORD-20240083,2024-05-27,Helsinki Nordic Parts Oy,Finland,Machinery,Busan → Los Angeles,24,27,3,5359.67,864,0.46,None,0,299.68
+ORD-20240084,2024-05-20,Helsinki Nordic Parts Oy,Finland,Machinery,Helsinki → Stockholm → Hamburg,53,68,15,47668.43,4501,1.58,Labor Strike,0,5371.64
+ORD-20240085,2024-10-19,Osaka Advanced Materials,Japan,Electronics,Istanbul → Piraeus → Marseille,21,21,0,105052.87,4196,0.89,None,1,11902.61
+ORD-20240086,2024-10-28,Guangzhou Container Corp.,China,Logistics,Shanghai → Rotterdam,50,50,0,463438.66,2758,1.06,None,1,29723.8
+ORD-20240087,2024-07-20,Osaka Advanced Materials,Japan,Electronics,Guangzhou → Suez → Rotterdam,39,42,3,3405.34,3650,0.0,Supplier Quality Issue,0,282.09
+ORD-20240088,2024-06-30,Helsinki Nordic Parts Oy,Finland,Machinery,Mumbai → Felixstowe,37,42,5,16695.23,4208,1.15,Demand Surge,0,917.95
+ORD-20240089,2024-02-18,Seoul Semiconductor Inc.,South Korea,Electronics,Shenzhen → Hamburg,20,24,4,3117.66,391,2.09,None,0,112.35
+ORD-20240090,2024-07-29,Guangzhou Container Corp.,China,Logistics,Mumbai → Felixstowe,45,54,9,23648.67,335,0.95,Equipment Failure,0,1335.3
+ORD-20240091,2024-07-12,Tamil Nadu Textiles Ltd.,India,Textiles,Shenzhen → Hamburg,41,50,9,89303.95,4976,0.65,Labor Strike,0,3285.97
+ORD-20240092,2024-06-10,Tamil Nadu Textiles Ltd.,India,Textiles,Helsinki → Stockholm → Hamburg,46,50,4,9330.35,3512,0.76,Port Congestion,0,466.31
+ORD-20240093,2024-09-11,Rotterdam Port Services,Netherlands,Logistics,Ho Chi Minh → Singapore → Rotterdam,21,37,16,22833.42,3725,0.62,Port Congestion,0,1184.72
+ORD-20240094,2024-06-13,Rotterdam Port Services,Netherlands,Logistics,Santos → Antwerp,34,44,10,16729.7,4475,0.0,Geopolitical Tension,0,1845.96
+ORD-20240095,2024-01-11,Osaka Advanced Materials,Japan,Electronics,Santos → Antwerp,55,58,3,14835.86,1605,0.75,None,0,1278.46
+ORD-20240096,2024-08-13,Michigan Auto Components,USA,Automotive,Guangzhou → Suez → Rotterdam,57,79,22,70699.04,4273,0.78,Customs Delay,0,3279.7
+ORD-20240097,2024-07-27,Bavaria Precision GmbH,Germany,Machinery,Mumbai → Felixstowe,27,27,0,154032.92,1351,0.16,None,1,8395.97
+ORD-20240098,2024-05-25,Helsinki Nordic Parts Oy,Finland,Machinery,Tokyo → Long Beach,34,34,0,8852.3,4733,0.8,None,1,430.03
+ORD-20240099,2024-01-27,Seoul Semiconductor Inc.,South Korea,Electronics,Tokyo → Long Beach,44,47,3,145015.16,504,1.39,None,0,9628.19
+ORD-20240100,2024-11-05,Seoul Semiconductor Inc.,South Korea,Electronics,Shenzhen → Hamburg,56,59,3,29988.4,4939,1.21,Customs Delay,0,2847.04
+ORD-20240101,2024-11-05,Rotterdam Port Services,Netherlands,Logistics,Mumbai → Felixstowe,47,93,46,18967.14,1835,0.51,Geopolitical Tension,0,1416.33
+ORD-20240102,2024-07-19,Helsinki Nordic Parts Oy,Finland,Machinery,Shenzhen → Hamburg,39,42,3,25499.44,1290,1.18,Equipment Failure,0,1819.93
+ORD-20240103,2024-08-16,Tamil Nadu Textiles Ltd.,India,Textiles,Mumbai → Felixstowe,57,60,3,46451.87,2372,0.01,None,0,2708.78
+ORD-20240104,2024-01-17,Helsinki Nordic Parts Oy,Finland,Machinery,Shanghai → Rotterdam,23,23,0,23242.09,3713,0.99,None,1,2384.42
+ORD-20240105,2024-07-16,Guangzhou Container Corp.,China,Logistics,Busan → Los Angeles,21,34,13,45830.4,3692,1.21,Weather Disruption,0,1514.93
+ORD-20240106,2024-05-16,Osaka Advanced Materials,Japan,Electronics,Ho Chi Minh → Singapore → Rotterdam,21,21,0,21005.38,2469,1.14,None,1,2226.77
+ORD-20240107,2024-04-12,Bavaria Precision GmbH,Germany,Machinery,Helsinki → Stockholm → Hamburg,30,31,1,1969.82,180,0.28,None,1,187.58
+ORD-20240108,2024-01-15,Ho Chi Minh Manufacturing,Vietnam,Textiles,Ho Chi Minh → Singapore → Rotterdam,17,19,2,75979.09,4161,0.06,None,0,5198.0
+ORD-20240109,2024-11-06,Ho Chi Minh Manufacturing,Vietnam,Textiles,Shenzhen → Hamburg,48,49,1,23304.94,3860,0.79,None,1,1917.25
+ORD-20240110,2024-09-22,Ho Chi Minh Manufacturing,Vietnam,Textiles,Guangzhou → Suez → Rotterdam,43,58,15,11313.26,2674,0.59,Geopolitical Tension,0,700.47
+ORD-20240111,2024-05-25,Bavaria Precision GmbH,Germany,Machinery,Santos → Antwerp,50,57,7,15706.95,2682,0.68,Port Congestion,0,647.12
+ORD-20240112,2024-10-19,Helsinki Nordic Parts Oy,Finland,Machinery,Helsinki → Stockholm → Hamburg,50,63,13,7632.81,3465,1.95,Port Congestion,0,343.73
+ORD-20240113,2024-02-28,São Paulo Chemicals S.A.,Brazil,Chemicals,Santos → Antwerp,21,21,0,89368.5,3614,1.61,None,1,3648.96
+ORD-20240114,2024-11-08,Helsinki Nordic Parts Oy,Finland,Machinery,Shenzhen → Hamburg,39,73,34,12147.0,776,0.72,Port Congestion,0,1330.59
+ORD-20240115,2024-08-28,Tamil Nadu Textiles Ltd.,India,Textiles,Santos → Antwerp,55,62,7,33267.7,4119,0.61,Labor Strike,0,2863.16
+ORD-20240116,2024-03-08,Istanbul Trading House,Turkey,Textiles,Guangzhou → Suez → Rotterdam,27,27,0,7676.77,2732,1.07,None,1,610.9
+ORD-20240117,2024-05-03,Helsinki Nordic Parts Oy,Finland,Machinery,Shenzhen → Hamburg,28,46,18,80848.44,963,0.54,Port Congestion,0,8619.14
+ORD-20240118,2024-07-04,Rotterdam Port Services,Netherlands,Logistics,Mumbai → Felixstowe,16,24,8,28811.95,2046,3.38,Supplier Quality Issue,0,2932.14
+ORD-20240119,2024-02-28,Rotterdam Port Services,Netherlands,Logistics,Shanghai → Rotterdam,54,60,6,14311.94,4501,4.57,Supplier Quality Issue,0,633.65
+ORD-20240120,2024-09-05,Helsinki Nordic Parts Oy,Finland,Machinery,Helsinki → Stockholm → Hamburg,44,45,1,14123.73,3791,0.38,None,1,1578.79
+ORD-20240121,2024-09-14,Bavaria Precision GmbH,Germany,Machinery,Santos → Antwerp,27,27,0,10529.95,3167,1.13,None,1,425.68
+ORD-20240122,2024-12-30,Bavaria Precision GmbH,Germany,Machinery,Istanbul → Piraeus → Marseille,48,51,3,2273.2,1297,0.62,Customs Delay,0,104.92
+ORD-20240123,2024-07-14,Osaka Advanced Materials,Japan,Electronics,Tokyo → Long Beach,33,35,2,17612.31,1090,0.6,None,0,1750.46
+ORD-20240124,2024-07-11,Shenzhen ElectroParts Co.,China,Electronics,Helsinki → Stockholm → Hamburg,35,35,0,34636.19,2478,0.49,None,1,3599.95
+ORD-20240125,2024-01-26,Tamil Nadu Textiles Ltd.,India,Textiles,Helsinki → Stockholm → Hamburg,47,95,48,17992.91,88,1.45,Weather Disruption,0,1022.96
+ORD-20240126,2024-01-22,Bavaria Precision GmbH,Germany,Machinery,Santos → Antwerp,24,53,29,25064.7,3561,1.13,Weather Disruption,0,1698.77
+ORD-20240127,2024-09-18,Helsinki Nordic Parts Oy,Finland,Machinery,Santos → Antwerp,32,67,35,19555.05,4715,0.68,Weather Disruption,0,961.71
+ORD-20240128,2024-10-06,Shenzhen ElectroParts Co.,China,Electronics,Guangzhou → Suez → Rotterdam,25,31,6,33606.22,1657,0.59,Demand Surge,0,1283.92
+ORD-20240129,2024-07-17,Rotterdam Port Services,Netherlands,Logistics,Shenzhen → Hamburg,16,16,0,40806.73,4523,0.67,None,1,3488.92
+ORD-20240130,2024-09-29,Istanbul Trading House,Turkey,Textiles,Ho Chi Minh → Singapore → Rotterdam,57,72,15,9054.35,166,0.79,Weather Disruption,0,752.63
+ORD-20240131,2024-03-12,Rotterdam Port Services,Netherlands,Logistics,Shanghai → Rotterdam,34,44,10,94673.18,2093,1.17,Port Congestion,0,9484.98
+ORD-20240132,2024-06-27,Rotterdam Port Services,Netherlands,Logistics,Tokyo → Long Beach,37,43,6,21931.45,2770,0.22,Customs Delay,0,1762.6
+ORD-20240133,2024-01-02,Bavaria Precision GmbH,Germany,Machinery,Shanghai → Rotterdam,46,51,5,12514.84,3224,1.34,Port Congestion,0,524.93
+ORD-20240134,2024-06-22,Guangzhou Container Corp.,China,Logistics,Helsinki → Stockholm → Hamburg,28,29,1,28358.49,3194,1.24,Customs Delay,1,983.4
+ORD-20240135,2024-07-22,Istanbul Trading House,Turkey,Textiles,Shenzhen → Hamburg,21,23,2,43097.96,4256,0.86,None,0,4463.09
+ORD-20240136,2024-05-06,Seoul Semiconductor Inc.,South Korea,Electronics,Mumbai → Felixstowe,54,58,4,68883.68,2184,0.65,Customs Delay,0,5883.82
+ORD-20240137,2024-08-25,Tamil Nadu Textiles Ltd.,India,Textiles,Ho Chi Minh → Singapore → Rotterdam,49,53,4,17618.98,2385,1.32,None,0,1318.56
+ORD-20240138,2024-07-29,Bavaria Precision GmbH,Germany,Machinery,Tokyo → Long Beach,35,41,6,5690.81,4180,3.35,Supplier Quality Issue,0,283.69
+ORD-20240139,2024-11-27,Michigan Auto Components,USA,Automotive,Shanghai → Rotterdam,43,45,2,15840.15,4661,1.24,None,0,1194.92
+ORD-20240140,2024-04-05,Bavaria Precision GmbH,Germany,Machinery,Shanghai → Rotterdam,54,64,10,55367.53,2675,1.46,Equipment Failure,0,4924.99
+ORD-20240141,2024-07-04,Tamil Nadu Textiles Ltd.,India,Textiles,Mumbai → Felixstowe,25,41,16,37315.47,3008,1.17,Geopolitical Tension,0,2480.65
+ORD-20240142,2024-01-14,Guangzhou Container Corp.,China,Logistics,Helsinki → Stockholm → Hamburg,27,38,11,9313.82,3102,0.35,Labor Strike,0,618.92
+ORD-20240143,2024-03-24,Rotterdam Port Services,Netherlands,Logistics,Ho Chi Minh → Singapore → Rotterdam,15,25,10,18631.21,2090,1.32,Port Congestion,0,574.08
+ORD-20240144,2024-06-12,Shenzhen ElectroParts Co.,China,Electronics,Istanbul → Piraeus → Marseille,58,63,5,15454.96,3828,0.0,Weather Disruption,0,1087.87
+ORD-20240145,2024-09-13,Ho Chi Minh Manufacturing,Vietnam,Textiles,Guangzhou → Suez → Rotterdam,18,27,9,10003.32,2410,0.63,Weather Disruption,0,333.11
+ORD-20240146,2024-07-22,Osaka Advanced Materials,Japan,Electronics,Busan → Los Angeles,50,50,0,12565.93,1440,1.7,None,1,1358.94
+ORD-20240147,2024-11-29,Ho Chi Minh Manufacturing,Vietnam,Textiles,Santos → Antwerp,15,18,3,53059.44,1058,0.76,Customs Delay,0,4383.79
+ORD-20240148,2024-10-02,Ho Chi Minh Manufacturing,Vietnam,Textiles,Helsinki → Stockholm → Hamburg,37,37,0,35601.3,3299,1.01,None,1,1470.93
+ORD-20240149,2024-08-21,São Paulo Chemicals S.A.,Brazil,Chemicals,Shenzhen → Hamburg,21,21,0,30695.86,4662,0.47,None,1,3582.24
+ORD-20240150,2024-11-06,Bavaria Precision GmbH,Germany,Machinery,Shanghai → Rotterdam,39,45,6,69951.58,4002,0.95,Geopolitical Tension,0,2289.85
+ORD-20240151,2024-10-28,Rotterdam Port Services,Netherlands,Logistics,Guangzhou → Suez → Rotterdam,17,18,1,5588.1,3174,1.22,None,1,342.95
+ORD-20240152,2024-07-10,Bavaria Precision GmbH,Germany,Machinery,Shenzhen → Hamburg,19,30,11,194550.53,4833,2.0,Supplier Quality Issue,0,10891.27
+ORD-20240153,2024-04-07,Helsinki Nordic Parts Oy,Finland,Machinery,Santos → Antwerp,51,62,11,28209.93,3603,3.58,Supplier Quality Issue,0,1952.2
+ORD-20240154,2024-12-09,Helsinki Nordic Parts Oy,Finland,Machinery,Shanghai → Rotterdam,20,28,8,47215.44,4139,1.6,Port Congestion,0,3067.6
+ORD-20240155,2024-10-31,Istanbul Trading House,Turkey,Textiles,Shanghai → Rotterdam,45,62,17,7971.65,3388,1.62,Geopolitical Tension,0,683.6
+ORD-20240156,2024-03-25,Istanbul Trading House,Turkey,Textiles,Mumbai → Felixstowe,39,41,2,24527.0,3072,0.21,None,0,1913.7
+ORD-20240157,2024-11-21,Helsinki Nordic Parts Oy,Finland,Machinery,Ho Chi Minh → Singapore → Rotterdam,59,60,1,30866.59,764,0.19,None,1,2257.17
+ORD-20240158,2024-11-29,Tamil Nadu Textiles Ltd.,India,Textiles,Shenzhen → Hamburg,17,23,6,12351.64,1742,0.89,Weather Disruption,0,716.61
+ORD-20240159,2024-01-02,São Paulo Chemicals S.A.,Brazil,Chemicals,Shenzhen → Hamburg,26,38,12,117055.42,3229,0.85,Geopolitical Tension,0,10981.46
+ORD-20240160,2024-10-24,Rotterdam Port Services,Netherlands,Logistics,Shanghai → Rotterdam,49,60,11,4443.37,1458,1.04,Geopolitical Tension,0,178.21
+ORD-20240161,2024-04-27,Guangzhou Container Corp.,China,Logistics,Tokyo → Long Beach,34,34,0,9486.36,59,0.47,None,1,433.81
+ORD-20240162,2024-03-12,Istanbul Trading House,Turkey,Textiles,Helsinki → Stockholm → Hamburg,37,43,6,79524.51,3733,1.13,Supplier Quality Issue,0,5418.52
+ORD-20240163,2024-05-25,Seoul Semiconductor Inc.,South Korea,Electronics,Guangzhou → Suez → Rotterdam,32,36,4,4987.12,1634,1.12,None,0,246.9
+ORD-20240164,2024-10-19,Shenzhen ElectroParts Co.,China,Electronics,Tokyo → Long Beach,28,33,5,36190.75,699,1.17,Weather Disruption,0,1276.12
+ORD-20240165,2024-11-15,Istanbul Trading House,Turkey,Textiles,Shenzhen → Hamburg,48,55,7,4347.7,4058,1.08,Demand Surge,0,237.71
+ORD-20240166,2024-08-16,São Paulo Chemicals S.A.,Brazil,Chemicals,Istanbul → Piraeus → Marseille,46,49,3,155449.46,1964,1.38,Demand Surge,0,10853.0
+ORD-20240167,2024-01-05,Ho Chi Minh Manufacturing,Vietnam,Textiles,Shenzhen → Hamburg,57,70,13,3422.63,1785,1.03,Weather Disruption,0,202.59
+ORD-20240168,2024-11-21,Tamil Nadu Textiles Ltd.,India,Textiles,Tokyo → Long Beach,15,19,4,50716.04,2451,1.77,None,0,3558.83
+ORD-20240169,2024-05-29,São Paulo Chemicals S.A.,Brazil,Chemicals,Istanbul → Piraeus → Marseille,57,89,32,6708.76,257,1.11,Port Congestion,0,448.5
+ORD-20240170,2024-01-12,Istanbul Trading House,Turkey,Textiles,Ho Chi Minh → Singapore → Rotterdam,30,52,22,5938.58,1590,2.03,Supplier Quality Issue,0,572.16
+ORD-20240171,2024-04-30,Rotterdam Port Services,Netherlands,Logistics,Shanghai → Rotterdam,43,60,17,36688.35,1062,0.97,Regulatory Change,0,3828.29
+ORD-20240172,2024-08-13,Michigan Auto Components,USA,Automotive,Santos → Antwerp,27,35,8,9460.26,2546,0.68,Port Congestion,0,543.94
+ORD-20240173,2024-06-02,São Paulo Chemicals S.A.,Brazil,Chemicals,Ho Chi Minh → Singapore → Rotterdam,17,17,0,11653.84,2240,0.84,None,1,748.83
+ORD-20240174,2024-06-06,Rotterdam Port Services,Netherlands,Logistics,Helsinki → Stockholm → Hamburg,27,27,0,9880.23,122,1.3,None,1,583.21
+ORD-20240175,2024-12-12,Tamil Nadu Textiles Ltd.,India,Textiles,Shenzhen → Hamburg,15,43,28,81070.52,842,1.04,Weather Disruption,0,5929.65
+ORD-20240176,2024-04-04,Shenzhen ElectroParts Co.,China,Electronics,Santos → Antwerp,27,44,17,22301.81,2010,0.14,Customs Delay,0,2325.37
+ORD-20240177,2024-01-25,Osaka Advanced Materials,Japan,Electronics,Shenzhen → Hamburg,28,29,1,23500.71,3729,1.13,None,1,2558.04
+ORD-20240178,2024-06-08,Ho Chi Minh Manufacturing,Vietnam,Textiles,Tokyo → Long Beach,42,57,15,26120.12,2003,0.46,Port Congestion,0,3122.35
+ORD-20240179,2024-03-23,Rotterdam Port Services,Netherlands,Logistics,Guangzhou → Suez → Rotterdam,22,28,6,20431.06,3615,0.95,Customs Delay,0,727.47
+ORD-20240180,2024-04-12,São Paulo Chemicals S.A.,Brazil,Chemicals,Santos → Antwerp,53,53,0,3494.14,869,1.26,None,1,311.03
+ORD-20240181,2024-06-26,Michigan Auto Components,USA,Automotive,Ho Chi Minh → Singapore → Rotterdam,50,50,0,16819.29,2189,0.14,None,1,1090.51
+ORD-20240182,2024-03-02,Osaka Advanced Materials,Japan,Electronics,Ho Chi Minh → Singapore → Rotterdam,40,67,27,20134.22,950,0.3,Geopolitical Tension,0,1596.97
+ORD-20240183,2024-09-12,Osaka Advanced Materials,Japan,Electronics,Santos → Antwerp,39,52,13,21223.69,643,0.0,Customs Delay,0,1390.21
+ORD-20240184,2024-01-21,Michigan Auto Components,USA,Automotive,Helsinki → Stockholm → Hamburg,55,55,0,86750.52,621,0.24,None,1,3199.14
+ORD-20240185,2024-08-29,Shenzhen ElectroParts Co.,China,Electronics,Helsinki → Stockholm → Hamburg,53,60,7,7055.3,128,0.0,Equipment Failure,0,776.4
+ORD-20240186,2024-06-21,Guangzhou Container Corp.,China,Logistics,Istanbul → Piraeus → Marseille,32,75,43,16734.38,3626,0.85,Port Congestion,0,1625.89
+ORD-20240187,2024-05-31,Shenzhen ElectroParts Co.,China,Electronics,Mumbai → Felixstowe,30,30,0,104670.6,415,0.26,None,1,8317.7
+ORD-20240188,2024-11-15,Michigan Auto Components,USA,Automotive,Istanbul → Piraeus → Marseille,23,28,5,2606.19,1296,0.46,Port Congestion,0,307.11
+ORD-20240189,2024-02-18,Bavaria Precision GmbH,Germany,Machinery,Mumbai → Felixstowe,49,50,1,47573.2,427,1.41,None,1,3474.89
+ORD-20240190,2024-05-28,Bavaria Precision GmbH,Germany,Machinery,Helsinki → Stockholm → Hamburg,49,87,38,59751.76,4033,0.79,Weather Disruption,0,6157.97
+ORD-20240191,2024-01-11,Ho Chi Minh Manufacturing,Vietnam,Textiles,Shenzhen → Hamburg,23,37,14,6286.94,3747,0.0,Supplier Quality Issue,0,722.22
+ORD-20240192,2024-06-20,São Paulo Chemicals S.A.,Brazil,Chemicals,Busan → Los Angeles,45,51,6,61856.24,88,0.51,Labor Strike,0,6568.28
+ORD-20240193,2024-05-28,Istanbul Trading House,Turkey,Textiles,Shenzhen → Hamburg,26,63,37,63979.54,1809,1.17,Weather Disruption,0,2941.05
+ORD-20240194,2024-08-22,Michigan Auto Components,USA,Automotive,Tokyo → Long Beach,38,38,0,10080.64,332,0.79,None,1,439.12
+ORD-20240195,2024-06-19,Ho Chi Minh Manufacturing,Vietnam,Textiles,Tokyo → Long Beach,50,59,9,41927.62,2116,1.3,Demand Surge,0,2894.77
+ORD-20240196,2024-07-04,Rotterdam Port Services,Netherlands,Logistics,Helsinki → Stockholm → Hamburg,29,29,0,42064.46,1905,0.97,None,1,4290.84
+ORD-20240197,2024-01-10,Helsinki Nordic Parts Oy,Finland,Machinery,Guangzhou → Suez → Rotterdam,34,34,0,37553.55,2209,0.94,None,1,1144.28
+ORD-20240198,2024-02-23,Seoul Semiconductor Inc.,South Korea,Electronics,Helsinki → Stockholm → Hamburg,25,27,2,3866.76,1828,0.25,None,0,409.02
+ORD-20240199,2024-07-29,Michigan Auto Components,USA,Automotive,Istanbul → Piraeus → Marseille,50,56,6,44661.55,276,0.97,Customs Delay,0,1893.83
+ORD-20240200,2024-11-05,Michigan Auto Components,USA,Automotive,Busan → Los Angeles,53,59,6,89309.07,2370,0.51,Customs Delay,0,7407.13
+ORD-20240201,2024-08-03,São Paulo Chemicals S.A.,Brazil,Chemicals,Mumbai → Felixstowe,50,58,8,21504.76,643,0.47,Demand Surge,0,1810.55
+ORD-20240202,2024-10-31,Ho Chi Minh Manufacturing,Vietnam,Textiles,Mumbai → Felixstowe,59,68,9,50800.68,3024,1.28,Customs Delay,0,5296.57
+ORD-20240203,2024-12-15,Tamil Nadu Textiles Ltd.,India,Textiles,Santos → Antwerp,46,51,5,46221.69,1069,1.15,Port Congestion,0,2632.32
+ORD-20240204,2024-07-16,Shenzhen ElectroParts Co.,China,Electronics,Shanghai → Rotterdam,17,26,9,87281.27,124,0.65,Labor Strike,0,8431.26
+ORD-20240205,2024-03-01,Seoul Semiconductor Inc.,South Korea,Electronics,Busan → Los Angeles,23,24,1,166772.42,2807,5.01,Supplier Quality Issue,1,12779.29
+ORD-20240206,2024-02-04,Tamil Nadu Textiles Ltd.,India,Textiles,Busan → Los Angeles,59,71,12,40795.22,753,0.53,Weather Disruption,0,2997.11
+ORD-20240207,2024-09-16,Michigan Auto Components,USA,Automotive,Helsinki → Stockholm → Hamburg,52,52,0,26242.98,2709,0.5,None,1,2228.56
+ORD-20240208,2024-01-31,Ho Chi Minh Manufacturing,Vietnam,Textiles,Guangzhou → Suez → Rotterdam,33,33,0,19532.11,1293,0.7,None,1,1070.65
+ORD-20240209,2024-12-01,Guangzhou Container Corp.,China,Logistics,Istanbul → Piraeus → Marseille,29,31,2,15909.18,890,0.54,None,0,566.98
+ORD-20240210,2024-01-21,Seoul Semiconductor Inc.,South Korea,Electronics,Guangzhou → Suez → Rotterdam,17,30,13,21659.0,1472,2.6,Supplier Quality Issue,0,2475.93
+ORD-20240211,2024-05-21,Seoul Semiconductor Inc.,South Korea,Electronics,Helsinki → Stockholm → Hamburg,50,51,1,57131.88,1803,0.17,None,1,2697.03
+ORD-20240212,2024-12-10,Shenzhen ElectroParts Co.,China,Electronics,Mumbai → Felixstowe,34,34,0,15088.41,4774,0.43,None,1,1607.75
+ORD-20240213,2024-03-21,Guangzhou Container Corp.,China,Logistics,Shanghai → Rotterdam,37,55,18,8330.65,2140,0.89,Port Congestion,0,657.44
+ORD-20240214,2024-04-07,Michigan Auto Components,USA,Automotive,Tokyo → Long Beach,14,25,11,14179.7,3187,1.62,Geopolitical Tension,0,796.23
+ORD-20240215,2024-02-28,Rotterdam Port Services,Netherlands,Logistics,Tokyo → Long Beach,23,23,0,21669.84,2129,1.53,None,1,1154.48
+ORD-20240216,2024-03-08,São Paulo Chemicals S.A.,Brazil,Chemicals,Helsinki → Stockholm → Hamburg,59,59,0,38230.8,831,0.65,None,1,4536.05
+ORD-20240217,2024-03-06,Seoul Semiconductor Inc.,South Korea,Electronics,Shanghai → Rotterdam,38,46,8,3375.07,1627,0.31,Port Congestion,0,300.75
+ORD-20240218,2024-07-15,Istanbul Trading House,Turkey,Textiles,Shenzhen → Hamburg,24,31,7,21884.26,525,0.39,Customs Delay,0,1271.73
+ORD-20240219,2024-07-28,Istanbul Trading House,Turkey,Textiles,Istanbul → Piraeus → Marseille,55,61,6,67587.05,2872,0.02,Equipment Failure,0,7485.05
+ORD-20240220,2024-08-07,Helsinki Nordic Parts Oy,Finland,Machinery,Istanbul → Piraeus → Marseille,14,26,12,104538.01,737,0.7,Port Congestion,0,8925.12
+ORD-20240221,2024-02-01,Michigan Auto Components,USA,Automotive,Mumbai → Felixstowe,22,22,0,41173.67,624,0.8,None,1,3033.77
+ORD-20240222,2024-06-06,Osaka Advanced Materials,Japan,Electronics,Busan → Los Angeles,26,57,31,5287.95,1610,2.12,Supplier Quality Issue,0,202.91
+ORD-20240223,2024-06-02,São Paulo Chemicals S.A.,Brazil,Chemicals,Guangzhou → Suez → Rotterdam,18,18,0,6561.73,3607,1.7,None,1,382.49
+ORD-20240224,2024-12-29,Helsinki Nordic Parts Oy,Finland,Machinery,Shenzhen → Hamburg,57,64,7,33555.04,1204,2.6,Supplier Quality Issue,0,1744.55
+ORD-20240225,2024-08-05,Ho Chi Minh Manufacturing,Vietnam,Textiles,Istanbul → Piraeus → Marseille,46,49,3,76912.48,4483,1.18,Weather Disruption,0,6605.52
+ORD-20240226,2024-11-20,Michigan Auto Components,USA,Automotive,Shanghai → Rotterdam,57,79,22,99555.64,4434,0.99,Equipment Failure,0,5899.6
+ORD-20240227,2024-06-04,Rotterdam Port Services,Netherlands,Logistics,Istanbul → Piraeus → Marseille,52,58,6,8534.91,3880,1.24,Customs Delay,0,789.25
+ORD-20240228,2024-05-22,Istanbul Trading House,Turkey,Textiles,Tokyo → Long Beach,34,43,9,4380.09,509,1.14,Port Congestion,0,154.7
+ORD-20240229,2024-08-12,Bavaria Precision GmbH,Germany,Machinery,Mumbai → Felixstowe,19,19,0,6907.93,2647,0.88,None,1,348.2
+ORD-20240230,2024-07-08,Osaka Advanced Materials,Japan,Electronics,Istanbul → Piraeus → Marseille,48,75,27,20759.26,4415,0.65,Geopolitical Tension,0,2338.05
+ORD-20240231,2024-03-23,Guangzhou Container Corp.,China,Logistics,Tokyo → Long Beach,59,60,1,46094.13,2270,1.24,None,1,2550.71
+ORD-20240232,2024-11-12,São Paulo Chemicals S.A.,Brazil,Chemicals,Istanbul → Piraeus → Marseille,49,60,11,11706.43,3497,1.21,Port Congestion,0,429.41
+ORD-20240233,2024-07-14,Istanbul Trading House,Turkey,Textiles,Guangzhou → Suez → Rotterdam,17,17,0,14349.6,4058,1.2,None,1,1707.78
+ORD-20240234,2024-06-06,Guangzhou Container Corp.,China,Logistics,Shanghai → Rotterdam,25,53,28,205421.93,1349,1.23,Demand Surge,0,10234.18
+ORD-20240235,2024-07-19,Ho Chi Minh Manufacturing,Vietnam,Textiles,Shanghai → Rotterdam,22,23,1,500000.0,1497,0.47,None,1,49824.58
+ORD-20240236,2024-01-26,Istanbul Trading House,Turkey,Textiles,Mumbai → Felixstowe,42,62,20,2448.52,4650,0.29,Customs Delay,0,186.36
+ORD-20240237,2024-03-16,Ho Chi Minh Manufacturing,Vietnam,Textiles,Santos → Antwerp,58,59,1,7516.09,2444,0.33,None,1,728.49
+ORD-20240238,2024-03-27,Shenzhen ElectroParts Co.,China,Electronics,Istanbul → Piraeus → Marseille,51,55,4,25019.59,4428,0.57,Port Congestion,0,1065.89
+ORD-20240239,2024-04-02,Ho Chi Minh Manufacturing,Vietnam,Textiles,Helsinki → Stockholm → Hamburg,58,63,5,4695.98,4846,0.0,Labor Strike,0,143.21
+ORD-20240240,2024-02-12,Shenzhen ElectroParts Co.,China,Electronics,Istanbul → Piraeus → Marseille,33,42,9,3862.79,2479,0.64,Port Congestion,0,212.47
+ORD-20240241,2024-10-31,Rotterdam Port Services,Netherlands,Logistics,Busan → Los Angeles,54,56,2,24431.81,232,0.79,None,0,2277.13
+ORD-20240242,2024-06-16,Tamil Nadu Textiles Ltd.,India,Textiles,Shanghai → Rotterdam,57,59,2,33276.74,1182,1.18,None,0,2818.92
+ORD-20240243,2024-04-12,Shenzhen ElectroParts Co.,China,Electronics,Helsinki → Stockholm → Hamburg,41,41,0,10533.04,4083,1.34,None,1,944.18
+ORD-20240244,2024-08-26,Osaka Advanced Materials,Japan,Electronics,Mumbai → Felixstowe,41,82,41,44838.49,2752,0.54,Regulatory Change,0,3952.45
+ORD-20240245,2024-11-02,Seoul Semiconductor Inc.,South Korea,Electronics,Shenzhen → Hamburg,24,30,6,134185.97,3239,1.03,Demand Surge,0,12974.22
+ORD-20240246,2024-12-15,Michigan Auto Components,USA,Automotive,Mumbai → Felixstowe,53,53,0,32219.63,2332,1.75,None,1,2375.88
+ORD-20240247,2024-07-31,Seoul Semiconductor Inc.,South Korea,Electronics,Busan → Los Angeles,44,58,14,38761.17,2708,1.22,Equipment Failure,0,1433.59
+ORD-20240248,2024-05-01,Istanbul Trading House,Turkey,Textiles,Busan → Los Angeles,43,54,11,305281.69,3184,0.11,Equipment Failure,0,11875.04
+ORD-20240249,2024-11-08,Helsinki Nordic Parts Oy,Finland,Machinery,Helsinki → Stockholm → Hamburg,49,63,14,16254.0,3317,0.19,Geopolitical Tension,0,553.12
+ORD-20240250,2024-02-16,Shenzhen ElectroParts Co.,China,Electronics,Shanghai → Rotterdam,33,38,5,4043.22,3596,4.32,Supplier Quality Issue,0,270.36
+ORD-20240251,2024-10-20,Shenzhen ElectroParts Co.,China,Electronics,Shanghai → Rotterdam,18,52,34,21339.46,1950,0.94,Regulatory Change,0,2507.01
+ORD-20240252,2024-03-07,Rotterdam Port Services,Netherlands,Logistics,Istanbul → Piraeus → Marseille,24,30,6,19810.44,1307,0.61,Customs Delay,0,1299.35
+ORD-20240253,2024-01-30,Michigan Auto Components,USA,Automotive,Busan → Los Angeles,55,56,1,14756.17,835,0.03,None,1,894.74
+ORD-20240254,2024-06-13,São Paulo Chemicals S.A.,Brazil,Chemicals,Busan → Los Angeles,54,63,9,3701.4,4966,0.69,Demand Surge,0,211.76
+ORD-20240255,2024-12-06,Tamil Nadu Textiles Ltd.,India,Textiles,Helsinki → Stockholm → Hamburg,59,61,2,47187.74,4981,0.55,None,0,2890.48
+ORD-20240256,2024-05-04,Ho Chi Minh Manufacturing,Vietnam,Textiles,Istanbul → Piraeus → Marseille,48,60,12,31264.36,3785,1.25,Customs Delay,0,2684.34
+ORD-20240257,2024-12-06,Osaka Advanced Materials,Japan,Electronics,Ho Chi Minh → Singapore → Rotterdam,21,31,10,162320.54,1895,1.58,Port Congestion,0,12661.78
+ORD-20240258,2024-05-28,Ho Chi Minh Manufacturing,Vietnam,Textiles,Tokyo → Long Beach,24,36,12,46438.6,932,0.62,Regulatory Change,0,3326.9
+ORD-20240259,2024-12-17,Ho Chi Minh Manufacturing,Vietnam,Textiles,Santos → Antwerp,19,27,8,500000.0,2504,1.28,Demand Surge,0,32394.32
+ORD-20240260,2024-08-29,Helsinki Nordic Parts Oy,Finland,Machinery,Guangzhou → Suez → Rotterdam,30,30,0,31028.61,2020,1.56,None,1,3183.32
+ORD-20240261,2024-11-23,Tamil Nadu Textiles Ltd.,India,Textiles,Guangzhou → Suez → Rotterdam,58,70,12,168450.2,2540,1.16,Equipment Failure,0,16614.86
+ORD-20240262,2024-06-19,Michigan Auto Components,USA,Automotive,Tokyo → Long Beach,16,16,0,13467.67,2049,0.43,None,1,1397.7
+ORD-20240263,2024-02-04,Istanbul Trading House,Turkey,Textiles,Istanbul → Piraeus → Marseille,43,44,1,40770.03,3448,1.4,None,1,1476.39
+ORD-20240264,2024-07-06,Rotterdam Port Services,Netherlands,Logistics,Istanbul → Piraeus → Marseille,22,22,0,33581.74,3225,1.34,None,1,2213.68
+ORD-20240265,2024-12-23,Bavaria Precision GmbH,Germany,Machinery,Santos → Antwerp,24,28,4,174580.42,2142,3.51,Supplier Quality Issue,0,20244.41
+ORD-20240266,2024-01-16,Helsinki Nordic Parts Oy,Finland,Machinery,Tokyo → Long Beach,15,23,8,18699.71,4595,0.0,Port Congestion,0,1756.09
+ORD-20240267,2024-10-21,Rotterdam Port Services,Netherlands,Logistics,Shenzhen → Hamburg,16,16,0,51066.48,1100,0.83,None,1,5402.87
+ORD-20240268,2024-06-06,Shenzhen ElectroParts Co.,China,Electronics,Guangzhou → Suez → Rotterdam,26,26,0,112734.45,2434,0.15,None,1,10685.11
+ORD-20240269,2024-02-23,Seoul Semiconductor Inc.,South Korea,Electronics,Helsinki → Stockholm → Hamburg,33,34,1,6848.22,1061,0.26,None,1,552.62
+ORD-20240270,2024-09-20,São Paulo Chemicals S.A.,Brazil,Chemicals,Ho Chi Minh → Singapore → Rotterdam,31,39,8,6506.14,4995,1.08,Geopolitical Tension,0,354.19
+ORD-20240271,2024-08-28,Shenzhen ElectroParts Co.,China,Electronics,Guangzhou → Suez → Rotterdam,42,51,9,58377.61,3464,0.32,Port Congestion,0,3539.63
+ORD-20240272,2024-11-15,Ho Chi Minh Manufacturing,Vietnam,Textiles,Guangzhou → Suez → Rotterdam,42,46,4,17973.63,4282,0.87,None,0,1902.4
+ORD-20240273,2024-04-09,Ho Chi Minh Manufacturing,Vietnam,Textiles,Santos → Antwerp,31,32,1,18678.98,2721,0.89,None,1,755.42
+ORD-20240274,2024-11-11,Guangzhou Container Corp.,China,Logistics,Helsinki → Stockholm → Hamburg,40,40,0,8015.4,3846,1.01,None,1,754.84
+ORD-20240275,2024-01-24,Osaka Advanced Materials,Japan,Electronics,Shanghai → Rotterdam,57,63,6,10496.72,1366,0.64,Customs Delay,0,360.42
+ORD-20240276,2024-10-30,Osaka Advanced Materials,Japan,Electronics,Tokyo → Long Beach,52,64,12,31124.53,276,0.38,Labor Strike,0,1969.66
+ORD-20240277,2024-01-13,Ho Chi Minh Manufacturing,Vietnam,Textiles,Ho Chi Minh → Singapore → Rotterdam,31,35,4,46474.01,3943,0.23,Demand Surge,0,5075.62
+ORD-20240278,2024-04-18,Shenzhen ElectroParts Co.,China,Electronics,Santos → Antwerp,36,36,0,13338.95,989,1.57,None,1,639.33
+ORD-20240279,2024-09-08,São Paulo Chemicals S.A.,Brazil,Chemicals,Busan → Los Angeles,56,62,6,8833.54,2151,0.0,Supplier Quality Issue,0,929.23
+ORD-20240280,2024-10-06,Osaka Advanced Materials,Japan,Electronics,Tokyo → Long Beach,15,19,4,25408.07,724,0.0,Port Congestion,0,1976.35
+ORD-20240281,2024-01-24,Michigan Auto Components,USA,Automotive,Santos → Antwerp,42,62,20,17514.19,2327,0.67,Equipment Failure,0,946.69
+ORD-20240282,2024-04-01,Shenzhen ElectroParts Co.,China,Electronics,Istanbul → Piraeus → Marseille,25,28,3,144091.86,2272,0.68,Customs Delay,0,7766.9
+ORD-20240283,2024-02-02,Osaka Advanced Materials,Japan,Electronics,Guangzhou → Suez → Rotterdam,20,25,5,27741.42,4629,4.04,Supplier Quality Issue,0,2518.98
+ORD-20240284,2024-08-12,Helsinki Nordic Parts Oy,Finland,Machinery,Istanbul → Piraeus → Marseille,36,36,0,1439.15,693,0.33,None,1,159.68
+ORD-20240285,2024-08-13,Istanbul Trading House,Turkey,Textiles,Shenzhen → Hamburg,41,45,4,22585.51,3921,0.92,Equipment Failure,0,831.25
+ORD-20240286,2024-02-28,Istanbul Trading House,Turkey,Textiles,Shanghai → Rotterdam,39,41,2,12676.59,510,1.23,Customs Delay,0,1305.7
+ORD-20240287,2024-12-16,Rotterdam Port Services,Netherlands,Logistics,Santos → Antwerp,41,43,2,7490.75,1642,0.97,None,0,266.66
+ORD-20240288,2024-01-05,Shenzhen ElectroParts Co.,China,Electronics,Shenzhen → Hamburg,33,34,1,5961.66,3043,0.72,None,1,340.84
+ORD-20240289,2024-10-03,Bavaria Precision GmbH,Germany,Machinery,Helsinki → Stockholm → Hamburg,59,68,9,30886.73,2399,1.58,Port Congestion,0,2129.75
+ORD-20240290,2024-04-02,Tamil Nadu Textiles Ltd.,India,Textiles,Tokyo → Long Beach,21,22,1,1273.09,3613,1.1,Customs Delay,1,148.26
+ORD-20240291,2024-09-08,São Paulo Chemicals S.A.,Brazil,Chemicals,Mumbai → Felixstowe,39,50,11,249988.84,919,0.12,Regulatory Change,0,21501.76
+ORD-20240292,2024-09-16,Seoul Semiconductor Inc.,South Korea,Electronics,Tokyo → Long Beach,57,57,0,43761.57,979,0.48,None,1,3191.14
+ORD-20240293,2024-02-08,São Paulo Chemicals S.A.,Brazil,Chemicals,Shanghai → Rotterdam,30,40,10,39554.97,135,1.37,Customs Delay,0,3979.15
+ORD-20240294,2024-09-11,Ho Chi Minh Manufacturing,Vietnam,Textiles,Helsinki → Stockholm → Hamburg,56,78,22,33507.15,2419,1.49,Port Congestion,0,1770.65
+ORD-20240295,2024-12-14,Helsinki Nordic Parts Oy,Finland,Machinery,Guangzhou → Suez → Rotterdam,16,16,0,21836.98,650,1.11,None,1,2150.74
+ORD-20240296,2024-04-26,Shenzhen ElectroParts Co.,China,Electronics,Mumbai → Felixstowe,43,43,0,44590.58,2815,1.42,None,1,3005.6
+ORD-20240297,2024-09-13,Shenzhen ElectroParts Co.,China,Electronics,Shenzhen → Hamburg,39,39,0,22406.98,3836,0.32,None,1,2188.25
+ORD-20240298,2024-07-11,Osaka Advanced Materials,Japan,Electronics,Helsinki → Stockholm → Hamburg,30,36,6,25011.06,4796,1.09,Customs Delay,0,2018.37
+ORD-20240299,2024-03-16,Osaka Advanced Materials,Japan,Electronics,Mumbai → Felixstowe,39,39,0,5809.31,2088,1.51,None,1,423.33
+ORD-20240300,2024-04-18,Bavaria Precision GmbH,Germany,Machinery,Santos → Antwerp,42,53,11,13541.41,664,0.85,Weather Disruption,0,850.29
+ORD-20240301,2024-07-13,Seoul Semiconductor Inc.,South Korea,Electronics,Mumbai → Felixstowe,37,37,0,10061.29,3125,1.41,None,1,439.11
+ORD-20240302,2024-06-29,Istanbul Trading House,Turkey,Textiles,Shanghai → Rotterdam,36,37,1,1557.63,4826,0.46,None,1,183.14
+ORD-20240303,2024-03-25,Guangzhou Container Corp.,China,Logistics,Ho Chi Minh → Singapore → Rotterdam,33,41,8,22947.93,2037,1.41,Weather Disruption,0,2440.7
+ORD-20240304,2024-11-01,Guangzhou Container Corp.,China,Logistics,Helsinki → Stockholm → Hamburg,43,52,9,58963.06,255,1.96,Supplier Quality Issue,0,7073.15
+ORD-20240305,2024-01-16,São Paulo Chemicals S.A.,Brazil,Chemicals,Ho Chi Minh → Singapore → Rotterdam,35,50,15,8193.77,321,0.84,Geopolitical Tension,0,768.89
+ORD-20240306,2024-09-11,Helsinki Nordic Parts Oy,Finland,Machinery,Shenzhen → Hamburg,22,36,14,8350.54,2602,1.04,Weather Disruption,0,725.61
+ORD-20240307,2024-12-22,Helsinki Nordic Parts Oy,Finland,Machinery,Busan → Los Angeles,51,51,0,7967.17,1154,1.07,None,1,907.96
+ORD-20240308,2024-04-13,Rotterdam Port Services,Netherlands,Logistics,Shenzhen → Hamburg,28,29,1,20149.74,456,0.7,None,1,698.6
+ORD-20240309,2024-09-18,Istanbul Trading House,Turkey,Textiles,Tokyo → Long Beach,33,33,0,37324.36,1149,1.19,None,1,3373.93
+ORD-20240310,2024-12-02,Guangzhou Container Corp.,China,Logistics,Shanghai → Rotterdam,16,30,14,9367.55,4996,1.52,Labor Strike,0,940.46
+ORD-20240311,2024-03-18,Tamil Nadu Textiles Ltd.,India,Textiles,Istanbul → Piraeus → Marseille,46,46,0,14350.86,3436,1.74,None,1,1120.6
+ORD-20240312,2024-07-11,Rotterdam Port Services,Netherlands,Logistics,Mumbai → Felixstowe,18,18,0,16555.4,1905,0.93,None,1,1561.12
+ORD-20240313,2024-03-29,Tamil Nadu Textiles Ltd.,India,Textiles,Helsinki → Stockholm → Hamburg,33,33,0,74451.47,3143,1.33,None,1,3911.84
+ORD-20240314,2024-04-23,Rotterdam Port Services,Netherlands,Logistics,Ho Chi Minh → Singapore → Rotterdam,29,30,1,4382.69,162,1.14,None,1,139.29
+ORD-20240315,2024-10-09,Osaka Advanced Materials,Japan,Electronics,Busan → Los Angeles,25,27,2,7768.8,937,0.45,None,0,535.65
+ORD-20240316,2024-07-15,Tamil Nadu Textiles Ltd.,India,Textiles,Tokyo → Long Beach,15,18,3,67398.34,3815,0.52,Customs Delay,0,6759.35
+ORD-20240317,2024-01-29,Michigan Auto Components,USA,Automotive,Istanbul → Piraeus → Marseille,37,43,6,33125.92,1465,0.82,Weather Disruption,0,1528.52
+ORD-20240318,2024-11-20,Michigan Auto Components,USA,Automotive,Helsinki → Stockholm → Hamburg,41,71,30,8864.46,4570,0.85,Geopolitical Tension,0,325.0
+ORD-20240319,2024-04-07,Tamil Nadu Textiles Ltd.,India,Textiles,Helsinki → Stockholm → Hamburg,38,38,0,57606.85,4167,1.86,None,1,2474.49
+ORD-20240320,2024-08-06,Guangzhou Container Corp.,China,Logistics,Ho Chi Minh → Singapore → Rotterdam,42,42,0,9249.22,2245,1.64,None,1,817.31
+ORD-20240321,2024-11-18,Osaka Advanced Materials,Japan,Electronics,Shenzhen → Hamburg,19,30,11,110034.94,4705,1.19,Weather Disruption,0,5772.12
+ORD-20240322,2024-03-05,Bavaria Precision GmbH,Germany,Machinery,Santos → Antwerp,32,41,9,455230.77,4807,1.1,Port Congestion,0,28961.75
+ORD-20240323,2024-10-27,Ho Chi Minh Manufacturing,Vietnam,Textiles,Shanghai → Rotterdam,17,19,2,51102.51,3541,0.83,None,0,4870.85
+ORD-20240324,2024-06-24,Seoul Semiconductor Inc.,South Korea,Electronics,Tokyo → Long Beach,51,58,7,52767.92,1414,0.64,Port Congestion,0,5926.33
+ORD-20240325,2024-04-02,Ho Chi Minh Manufacturing,Vietnam,Textiles,Santos → Antwerp,22,53,31,144623.3,2267,1.45,Equipment Failure,0,13461.26
+ORD-20240326,2024-09-01,Rotterdam Port Services,Netherlands,Logistics,Ho Chi Minh → Singapore → Rotterdam,36,64,28,8599.69,4214,0.45,Port Congestion,0,317.7
+ORD-20240327,2024-07-21,Bavaria Precision GmbH,Germany,Machinery,Istanbul → Piraeus → Marseille,16,22,6,3737.69,1411,0.23,Customs Delay,0,382.96
+ORD-20240328,2024-11-14,Tamil Nadu Textiles Ltd.,India,Textiles,Santos → Antwerp,26,26,0,1111.79,1064,0.88,None,1,40.2
+ORD-20240329,2024-03-13,Seoul Semiconductor Inc.,South Korea,Electronics,Shanghai → Rotterdam,19,22,3,61332.41,2962,0.61,None,0,6782.21
+ORD-20240330,2024-02-25,Istanbul Trading House,Turkey,Textiles,Shenzhen → Hamburg,34,68,34,3170.23,1408,0.0,Geopolitical Tension,0,113.37
+ORD-20240331,2024-05-18,Bavaria Precision GmbH,Germany,Machinery,Tokyo → Long Beach,26,34,8,12483.91,3328,2.45,Supplier Quality Issue,0,690.28
+ORD-20240332,2024-08-29,Tamil Nadu Textiles Ltd.,India,Textiles,Tokyo → Long Beach,14,14,0,6603.34,2082,1.07,None,1,722.09
+ORD-20240333,2024-10-17,São Paulo Chemicals S.A.,Brazil,Chemicals,Mumbai → Felixstowe,17,24,7,6331.98,2380,2.27,Weather Disruption,0,393.34
+ORD-20240334,2024-12-09,Seoul Semiconductor Inc.,South Korea,Electronics,Santos → Antwerp,38,40,2,46112.57,1621,0.52,None,0,4007.16
+ORD-20240335,2024-11-09,Shenzhen ElectroParts Co.,China,Electronics,Helsinki → Stockholm → Hamburg,52,61,9,79051.28,2644,0.0,Weather Disruption,0,4853.76
+ORD-20240336,2024-09-17,Istanbul Trading House,Turkey,Textiles,Tokyo → Long Beach,55,55,0,1828.24,2992,0.25,None,1,165.69
+ORD-20240337,2024-02-14,São Paulo Chemicals S.A.,Brazil,Chemicals,Ho Chi Minh → Singapore → Rotterdam,30,30,0,24789.0,3139,1.36,None,1,1405.8
+ORD-20240338,2024-07-27,Michigan Auto Components,USA,Automotive,Shanghai → Rotterdam,56,58,2,198929.78,4819,2.01,None,0,10360.6
+ORD-20240339,2024-05-06,Guangzhou Container Corp.,China,Logistics,Tokyo → Long Beach,32,41,9,37032.52,186,0.12,Supplier Quality Issue,0,2913.77
+ORD-20240340,2024-06-23,Seoul Semiconductor Inc.,South Korea,Electronics,Istanbul → Piraeus → Marseille,55,61,6,2307.89,4286,0.96,Customs Delay,0,179.84
+ORD-20240341,2024-11-15,Shenzhen ElectroParts Co.,China,Electronics,Busan → Los Angeles,42,62,20,66777.68,4216,0.95,Equipment Failure,0,6083.5
+ORD-20240342,2024-04-12,Seoul Semiconductor Inc.,South Korea,Electronics,Shanghai → Rotterdam,14,28,14,13227.03,300,2.11,Port Congestion,0,1144.91
+ORD-20240343,2024-11-05,Seoul Semiconductor Inc.,South Korea,Electronics,Guangzhou → Suez → Rotterdam,41,41,0,16817.91,1671,1.61,None,1,1781.01
+ORD-20240344,2024-04-27,Tamil Nadu Textiles Ltd.,India,Textiles,Mumbai → Felixstowe,54,69,15,8433.39,4687,0.77,Regulatory Change,0,744.67
+ORD-20240345,2024-02-17,Bavaria Precision GmbH,Germany,Machinery,Mumbai → Felixstowe,15,36,21,43750.3,3456,0.43,Port Congestion,0,1574.61
+ORD-20240346,2024-06-21,Istanbul Trading House,Turkey,Textiles,Shanghai → Rotterdam,31,58,27,6042.38,255,0.46,Geopolitical Tension,0,383.86
+ORD-20240347,2024-03-02,Helsinki Nordic Parts Oy,Finland,Machinery,Ho Chi Minh → Singapore → Rotterdam,17,25,8,44254.8,3356,0.7,Equipment Failure,0,4638.93
+ORD-20240348,2024-12-13,Shenzhen ElectroParts Co.,China,Electronics,Guangzhou → Suez → Rotterdam,44,44,0,135348.89,2005,1.03,None,1,13585.83
+ORD-20240349,2024-07-27,Guangzhou Container Corp.,China,Logistics,Helsinki → Stockholm → Hamburg,48,50,2,118663.14,4728,1.15,None,0,10635.01
+ORD-20240350,2024-08-02,Ho Chi Minh Manufacturing,Vietnam,Textiles,Tokyo → Long Beach,44,53,9,25970.88,3695,1.38,Demand Surge,0,1144.87
+ORD-20240351,2024-01-16,Seoul Semiconductor Inc.,South Korea,Electronics,Tokyo → Long Beach,21,27,6,14120.6,699,0.1,Demand Surge,0,1068.02
+ORD-20240352,2024-01-02,Shenzhen ElectroParts Co.,China,Electronics,Helsinki → Stockholm → Hamburg,25,33,8,10002.58,3927,1.23,Equipment Failure,0,780.13
+ORD-20240353,2024-08-09,Tamil Nadu Textiles Ltd.,India,Textiles,Tokyo → Long Beach,14,43,29,6529.08,2965,1.15,Regulatory Change,0,679.93
+ORD-20240354,2024-07-25,Seoul Semiconductor Inc.,South Korea,Electronics,Ho Chi Minh → Singapore → Rotterdam,17,41,24,53485.56,210,1.21,Equipment Failure,0,3685.75
+ORD-20240355,2024-03-03,Shenzhen ElectroParts Co.,China,Electronics,Busan → Los Angeles,35,55,20,37595.76,1887,1.36,Port Congestion,0,3384.23
+ORD-20240356,2024-02-25,Michigan Auto Components,USA,Automotive,Guangzhou → Suez → Rotterdam,59,60,1,15510.74,4249,0.47,None,1,1509.51
+ORD-20240357,2024-09-12,Shenzhen ElectroParts Co.,China,Electronics,Tokyo → Long Beach,51,109,58,30646.25,1006,1.18,Port Congestion,0,3285.96
+ORD-20240358,2024-12-16,Helsinki Nordic Parts Oy,Finland,Machinery,Mumbai → Felixstowe,28,32,4,45934.08,2556,4.32,Supplier Quality Issue,0,3718.65
+ORD-20240359,2024-10-17,Ho Chi Minh Manufacturing,Vietnam,Textiles,Busan → Los Angeles,35,49,14,10752.76,3554,0.99,Port Congestion,0,867.81
+ORD-20240360,2024-05-04,Osaka Advanced Materials,Japan,Electronics,Busan → Los Angeles,23,30,7,81566.71,2780,0.38,Geopolitical Tension,0,6696.27
+ORD-20240361,2024-05-18,Tamil Nadu Textiles Ltd.,India,Textiles,Ho Chi Minh → Singapore → Rotterdam,59,79,20,35968.48,3684,0.65,Geopolitical Tension,0,3866.4
+ORD-20240362,2024-06-14,Seoul Semiconductor Inc.,South Korea,Electronics,Santos → Antwerp,38,67,29,655.41,3011,1.27,Labor Strike,0,26.15
+ORD-20240363,2024-05-12,Helsinki Nordic Parts Oy,Finland,Machinery,Busan → Los Angeles,36,36,0,74143.35,2555,1.47,None,1,5925.68
+ORD-20240364,2024-09-16,Shenzhen ElectroParts Co.,China,Electronics,Ho Chi Minh → Singapore → Rotterdam,14,26,12,4514.33,2527,1.92,Customs Delay,0,204.39
+ORD-20240365,2024-04-21,São Paulo Chemicals S.A.,Brazil,Chemicals,Shenzhen → Hamburg,46,47,1,40123.59,1191,1.09,None,1,3511.33
+ORD-20240366,2024-10-19,Seoul Semiconductor Inc.,South Korea,Electronics,Shenzhen → Hamburg,51,51,0,27058.44,2973,0.65,None,1,1676.09
+ORD-20240367,2024-01-08,Michigan Auto Components,USA,Automotive,Santos → Antwerp,42,51,9,5671.8,1004,1.11,Geopolitical Tension,0,622.47
+ORD-20240368,2024-08-02,Helsinki Nordic Parts Oy,Finland,Machinery,Busan → Los Angeles,37,37,0,15039.52,1878,0.93,None,1,1768.71
+ORD-20240369,2024-08-09,Rotterdam Port Services,Netherlands,Logistics,Busan → Los Angeles,59,63,4,58948.11,3906,2.19,Supplier Quality Issue,0,2145.31
+ORD-20240370,2024-10-16,Ho Chi Minh Manufacturing,Vietnam,Textiles,Helsinki → Stockholm → Hamburg,33,64,31,8992.14,4709,1.42,Port Congestion,0,1067.16
+ORD-20240371,2024-03-12,Istanbul Trading House,Turkey,Textiles,Istanbul → Piraeus → Marseille,53,58,5,1048.52,159,0.17,Port Congestion,0,33.39
+ORD-20240372,2024-01-28,Seoul Semiconductor Inc.,South Korea,Electronics,Ho Chi Minh → Singapore → Rotterdam,49,50,1,13970.66,4311,0.97,None,1,1506.31
+ORD-20240373,2024-10-04,Rotterdam Port Services,Netherlands,Logistics,Ho Chi Minh → Singapore → Rotterdam,15,16,1,133343.75,2550,1.56,None,1,7644.08
+ORD-20240374,2024-04-21,Rotterdam Port Services,Netherlands,Logistics,Mumbai → Felixstowe,36,48,12,19166.7,4970,0.3,Port Congestion,0,1202.57
+ORD-20240375,2024-06-24,Michigan Auto Components,USA,Automotive,Guangzhou → Suez → Rotterdam,31,32,1,39280.37,1344,0.98,None,1,1337.36
+ORD-20240376,2024-01-13,Guangzhou Container Corp.,China,Logistics,Ho Chi Minh → Singapore → Rotterdam,30,30,0,239080.88,496,1.72,None,1,21332.57
+ORD-20240377,2024-02-17,Istanbul Trading House,Turkey,Textiles,Mumbai → Felixstowe,31,39,8,44548.9,2927,0.82,Customs Delay,0,4288.35
+ORD-20240378,2024-09-26,Ho Chi Minh Manufacturing,Vietnam,Textiles,Helsinki → Stockholm → Hamburg,44,98,54,110592.92,2942,0.35,Geopolitical Tension,0,8999.94
+ORD-20240379,2024-08-09,Ho Chi Minh Manufacturing,Vietnam,Textiles,Busan → Los Angeles,16,19,3,35685.72,769,0.99,Customs Delay,0,4185.7
+ORD-20240380,2024-01-06,Rotterdam Port Services,Netherlands,Logistics,Guangzhou → Suez → Rotterdam,27,58,31,17518.11,748,1.42,Weather Disruption,0,1429.3
+ORD-20240381,2024-12-10,Osaka Advanced Materials,Japan,Electronics,Santos → Antwerp,54,64,10,7689.48,3608,1.55,Weather Disruption,0,662.16
+ORD-20240382,2024-10-02,Seoul Semiconductor Inc.,South Korea,Electronics,Shenzhen → Hamburg,26,30,4,41501.43,960,0.48,Weather Disruption,0,2130.58
+ORD-20240383,2024-06-22,Helsinki Nordic Parts Oy,Finland,Machinery,Ho Chi Minh → Singapore → Rotterdam,21,25,4,7233.51,4926,0.0,Customs Delay,0,712.15
+ORD-20240384,2024-09-02,Guangzhou Container Corp.,China,Logistics,Shenzhen → Hamburg,31,46,15,1728.76,547,1.39,Labor Strike,0,78.42
+ORD-20240385,2024-04-21,Osaka Advanced Materials,Japan,Electronics,Busan → Los Angeles,30,39,9,14208.52,2811,0.58,Labor Strike,0,1227.18
+ORD-20240386,2024-11-03,Shenzhen ElectroParts Co.,China,Electronics,Guangzhou → Suez → Rotterdam,22,22,0,3416.05,1856,0.65,None,1,245.65
+ORD-20240387,2024-03-12,Istanbul Trading House,Turkey,Textiles,Guangzhou → Suez → Rotterdam,40,44,4,122386.63,1554,0.49,Customs Delay,0,6281.37
+ORD-20240388,2024-02-25,Osaka Advanced Materials,Japan,Electronics,Busan → Los Angeles,19,25,6,24777.25,1306,4.44,Supplier Quality Issue,0,1373.95
+ORD-20240389,2024-10-31,Tamil Nadu Textiles Ltd.,India,Textiles,Istanbul → Piraeus → Marseille,34,35,1,27861.87,4813,1.65,None,1,1318.09
+ORD-20240390,2024-02-07,Ho Chi Minh Manufacturing,Vietnam,Textiles,Shenzhen → Hamburg,50,52,2,7577.29,3797,1.28,None,0,884.29
+ORD-20240391,2024-10-14,São Paulo Chemicals S.A.,Brazil,Chemicals,Helsinki → Stockholm → Hamburg,30,30,0,4744.57,4941,0.39,None,1,498.71
+ORD-20240392,2024-07-26,Ho Chi Minh Manufacturing,Vietnam,Textiles,Istanbul → Piraeus → Marseille,17,21,4,4906.65,3408,0.84,Customs Delay,0,256.12
+ORD-20240393,2024-03-13,Michigan Auto Components,USA,Automotive,Helsinki → Stockholm → Hamburg,39,39,0,8474.19,4297,0.52,None,1,877.64
+ORD-20240394,2024-09-27,Seoul Semiconductor Inc.,South Korea,Electronics,Shanghai → Rotterdam,48,55,7,52706.6,4579,1.02,Customs Delay,0,5829.38
+ORD-20240395,2024-03-27,Guangzhou Container Corp.,China,Logistics,Santos → Antwerp,14,23,9,8076.16,677,0.0,Equipment Failure,0,329.43
+ORD-20240396,2024-10-20,Shenzhen ElectroParts Co.,China,Electronics,Santos → Antwerp,28,28,0,10169.46,1033,0.86,None,1,1131.02
+ORD-20240397,2024-03-31,Ho Chi Minh Manufacturing,Vietnam,Textiles,Ho Chi Minh → Singapore → Rotterdam,31,56,25,6565.63,1736,0.43,Port Congestion,0,528.22
+ORD-20240398,2024-07-18,São Paulo Chemicals S.A.,Brazil,Chemicals,Shanghai → Rotterdam,24,27,3,27246.01,360,0.34,None,0,1703.93
+ORD-20240399,2024-12-14,Helsinki Nordic Parts Oy,Finland,Machinery,Tokyo → Long Beach,18,27,9,63859.28,2061,1.56,Port Congestion,0,3197.79
+ORD-20240400,2024-07-23,Guangzhou Container Corp.,China,Logistics,Helsinki → Stockholm → Hamburg,21,50,29,113749.71,664,0.62,Weather Disruption,0,13340.01
+ORD-20240401,2024-06-10,Osaka Advanced Materials,Japan,Electronics,Istanbul → Piraeus → Marseille,44,61,17,6052.36,1499,0.91,Port Congestion,0,630.17
+ORD-20240402,2024-06-14,Shenzhen ElectroParts Co.,China,Electronics,Tokyo → Long Beach,48,51,3,6041.0,706,1.54,Supplier Quality Issue,0,634.99
+ORD-20240403,2024-01-14,Michigan Auto Components,USA,Automotive,Mumbai → Felixstowe,21,21,0,87963.82,1826,0.37,None,1,2771.57
+ORD-20240404,2024-02-27,Osaka Advanced Materials,Japan,Electronics,Tokyo → Long Beach,36,45,9,9981.1,1035,0.23,Regulatory Change,0,889.09
+ORD-20240405,2024-09-29,Bavaria Precision GmbH,Germany,Machinery,Santos → Antwerp,27,27,0,9278.94,4164,0.42,None,1,924.38
+ORD-20240406,2024-12-02,Ho Chi Minh Manufacturing,Vietnam,Textiles,Mumbai → Felixstowe,48,53,5,35737.67,4290,3.14,Supplier Quality Issue,0,3964.5
+ORD-20240407,2024-12-20,Bavaria Precision GmbH,Germany,Machinery,Shanghai → Rotterdam,45,49,4,230101.56,2006,0.72,None,0,10667.53
+ORD-20240408,2024-12-11,Helsinki Nordic Parts Oy,Finland,Machinery,Santos → Antwerp,41,54,13,9747.23,807,0.36,Labor Strike,0,1026.24
+ORD-20240409,2024-12-29,Guangzhou Container Corp.,China,Logistics,Istanbul → Piraeus → Marseille,52,52,0,4802.08,1531,1.65,None,1,280.13
+ORD-20240410,2024-08-08,Bavaria Precision GmbH,Germany,Machinery,Busan → Los Angeles,52,52,0,30602.37,502,0.6,None,1,3033.66
+ORD-20240411,2024-05-25,Michigan Auto Components,USA,Automotive,Helsinki → Stockholm → Hamburg,28,39,11,16011.61,1275,0.0,Labor Strike,0,536.94
+ORD-20240412,2024-05-18,Tamil Nadu Textiles Ltd.,India,Textiles,Helsinki → Stockholm → Hamburg,56,57,1,19666.06,858,1.01,None,1,963.24
+ORD-20240413,2024-10-17,Michigan Auto Components,USA,Automotive,Istanbul → Piraeus → Marseille,35,40,5,130909.7,2173,0.68,Customs Delay,0,11697.51
+ORD-20240414,2024-04-22,Shenzhen ElectroParts Co.,China,Electronics,Shenzhen → Hamburg,54,59,5,9339.18,4175,0.29,Customs Delay,0,932.67
+ORD-20240415,2024-01-25,Bavaria Precision GmbH,Germany,Machinery,Istanbul → Piraeus → Marseille,23,23,0,8893.27,4520,0.57,None,1,328.27
+ORD-20240416,2024-08-01,Helsinki Nordic Parts Oy,Finland,Machinery,Busan → Los Angeles,58,65,7,7022.89,4955,2.26,Supplier Quality Issue,0,752.97
+ORD-20240417,2024-05-23,Helsinki Nordic Parts Oy,Finland,Machinery,Helsinki → Stockholm → Hamburg,19,19,0,5890.67,2395,0.39,None,1,488.64
+ORD-20240418,2024-09-02,São Paulo Chemicals S.A.,Brazil,Chemicals,Ho Chi Minh → Singapore → Rotterdam,15,29,14,38877.32,1952,0.67,Port Congestion,0,2961.93
+ORD-20240419,2024-03-03,Rotterdam Port Services,Netherlands,Logistics,Shanghai → Rotterdam,30,49,19,26111.8,975,0.55,Weather Disruption,0,1440.77
+ORD-20240420,2024-06-28,Seoul Semiconductor Inc.,South Korea,Electronics,Ho Chi Minh → Singapore → Rotterdam,50,53,3,18265.19,4606,1.46,None,0,1797.56
+ORD-20240421,2024-10-07,São Paulo Chemicals S.A.,Brazil,Chemicals,Santos → Antwerp,19,23,4,32074.65,999,2.36,Supplier Quality Issue,0,2974.75
+ORD-20240422,2024-08-08,Helsinki Nordic Parts Oy,Finland,Machinery,Tokyo → Long Beach,49,49,0,15138.26,3456,1.11,None,1,1579.61
+ORD-20240423,2024-02-19,Istanbul Trading House,Turkey,Textiles,Santos → Antwerp,31,43,12,118387.07,3086,0.23,Port Congestion,0,14097.3
+ORD-20240424,2024-04-15,Seoul Semiconductor Inc.,South Korea,Electronics,Guangzhou → Suez → Rotterdam,44,45,1,197905.37,2512,0.66,None,1,16969.42
+ORD-20240425,2024-05-09,São Paulo Chemicals S.A.,Brazil,Chemicals,Helsinki → Stockholm → Hamburg,15,25,10,2462.22,294,0.0,Supplier Quality Issue,0,102.49
+ORD-20240426,2024-11-22,Osaka Advanced Materials,Japan,Electronics,Santos → Antwerp,39,47,8,11637.71,4092,1.13,Regulatory Change,0,614.15
+ORD-20240427,2024-04-17,Rotterdam Port Services,Netherlands,Logistics,Santos → Antwerp,32,54,22,9236.37,61,0.3,Customs Delay,0,292.38
+ORD-20240428,2024-10-22,Seoul Semiconductor Inc.,South Korea,Electronics,Helsinki → Stockholm → Hamburg,46,46,0,8351.01,4566,1.15,None,1,739.38
+ORD-20240429,2024-08-29,Michigan Auto Components,USA,Automotive,Guangzhou → Suez → Rotterdam,56,111,55,56118.39,4733,0.78,Port Congestion,0,1824.18
+ORD-20240430,2024-08-13,Seoul Semiconductor Inc.,South Korea,Electronics,Guangzhou → Suez → Rotterdam,33,49,16,4738.39,1459,0.89,Labor Strike,0,425.24
+ORD-20240431,2024-06-04,Bavaria Precision GmbH,Germany,Machinery,Busan → Los Angeles,33,38,5,94804.72,1801,0.88,Demand Surge,0,5753.34
+ORD-20240432,2024-02-05,Seoul Semiconductor Inc.,South Korea,Electronics,Tokyo → Long Beach,58,72,14,62842.8,4293,0.55,Weather Disruption,0,7235.29
+ORD-20240433,2024-12-30,Tamil Nadu Textiles Ltd.,India,Textiles,Ho Chi Minh → Singapore → Rotterdam,29,37,8,16552.09,4855,0.82,Customs Delay,0,1516.44
+ORD-20240434,2024-05-21,Shenzhen ElectroParts Co.,China,Electronics,Ho Chi Minh → Singapore → Rotterdam,20,29,9,8846.46,421,0.94,Customs Delay,0,778.85
+ORD-20240435,2024-09-01,Helsinki Nordic Parts Oy,Finland,Machinery,Shanghai → Rotterdam,44,54,10,22693.39,985,2.05,Supplier Quality Issue,0,2507.54
+ORD-20240436,2024-05-12,São Paulo Chemicals S.A.,Brazil,Chemicals,Mumbai → Felixstowe,22,36,14,11518.35,690,0.13,Demand Surge,0,672.01
+ORD-20240437,2024-02-23,Guangzhou Container Corp.,China,Logistics,Ho Chi Minh → Singapore → Rotterdam,37,45,8,19762.69,4016,1.29,Geopolitical Tension,0,1174.39
+ORD-20240438,2024-07-12,Shenzhen ElectroParts Co.,China,Electronics,Shanghai → Rotterdam,42,45,3,56587.93,3794,0.34,None,0,4643.85
+ORD-20240439,2024-04-18,Ho Chi Minh Manufacturing,Vietnam,Textiles,Santos → Antwerp,33,33,0,22023.32,220,1.34,None,1,1030.64
+ORD-20240440,2024-03-26,Ho Chi Minh Manufacturing,Vietnam,Textiles,Guangzhou → Suez → Rotterdam,41,51,10,9070.47,3321,0.44,Equipment Failure,0,1058.64
+ORD-20240441,2024-10-25,Tamil Nadu Textiles Ltd.,India,Textiles,Helsinki → Stockholm → Hamburg,26,34,8,8947.75,1852,0.78,Regulatory Change,0,782.03
+ORD-20240442,2024-04-07,Helsinki Nordic Parts Oy,Finland,Machinery,Tokyo → Long Beach,56,65,9,65941.68,4473,0.03,Weather Disruption,0,5438.98
+ORD-20240443,2024-09-19,Michigan Auto Components,USA,Automotive,Istanbul → Piraeus → Marseille,24,24,0,88871.78,3684,0.61,None,1,8797.19
+ORD-20240444,2024-04-25,Michigan Auto Components,USA,Automotive,Tokyo → Long Beach,17,47,30,18275.58,2620,1.21,Geopolitical Tension,0,1847.69
+ORD-20240445,2024-01-26,Bavaria Precision GmbH,Germany,Machinery,Guangzhou → Suez → Rotterdam,38,46,8,1757.73,2879,1.03,Port Congestion,0,210.57
+ORD-20240446,2024-08-04,São Paulo Chemicals S.A.,Brazil,Chemicals,Istanbul → Piraeus → Marseille,51,73,22,6797.67,293,0.31,Geopolitical Tension,0,457.8
+ORD-20240447,2024-12-02,Guangzhou Container Corp.,China,Logistics,Tokyo → Long Beach,31,32,1,1492.87,440,0.3,Customs Delay,1,161.43
+ORD-20240448,2024-08-23,Shenzhen ElectroParts Co.,China,Electronics,Shanghai → Rotterdam,47,61,14,23806.45,779,0.42,Port Congestion,0,963.76
+ORD-20240449,2024-10-18,Rotterdam Port Services,Netherlands,Logistics,Mumbai → Felixstowe,56,69,13,16097.27,557,0.88,Demand Surge,0,1743.24
+ORD-20240450,2024-01-17,São Paulo Chemicals S.A.,Brazil,Chemicals,Busan → Los Angeles,52,54,2,40404.93,3765,1.54,None,0,1942.24
+ORD-20240451,2024-04-17,Michigan Auto Components,USA,Automotive,Shenzhen → Hamburg,25,25,0,64755.77,1528,0.22,None,1,7699.3
+ORD-20240452,2024-03-10,Seoul Semiconductor Inc.,South Korea,Electronics,Tokyo → Long Beach,57,67,10,90569.58,4035,1.14,Port Congestion,0,8196.78
+ORD-20240453,2024-08-16,Shenzhen ElectroParts Co.,China,Electronics,Helsinki → Stockholm → Hamburg,25,25,0,9799.43,320,0.6,None,1,832.3
+ORD-20240454,2024-06-20,Guangzhou Container Corp.,China,Logistics,Busan → Los Angeles,31,46,15,34101.62,4725,0.91,Demand Surge,0,1635.07
+ORD-20240455,2024-04-07,São Paulo Chemicals S.A.,Brazil,Chemicals,Shanghai → Rotterdam,42,51,9,97672.65,3306,1.09,Port Congestion,0,3058.23
+ORD-20240456,2024-08-11,Helsinki Nordic Parts Oy,Finland,Machinery,Ho Chi Minh → Singapore → Rotterdam,41,49,8,118240.95,529,1.08,Port Congestion,0,12456.84
+ORD-20240457,2024-09-27,Helsinki Nordic Parts Oy,Finland,Machinery,Ho Chi Minh → Singapore → Rotterdam,20,23,3,7857.05,84,1.21,Equipment Failure,0,271.88
+ORD-20240458,2024-03-07,Michigan Auto Components,USA,Automotive,Mumbai → Felixstowe,21,30,9,9198.48,606,0.8,Weather Disruption,0,734.0
+ORD-20240459,2024-11-11,Tamil Nadu Textiles Ltd.,India,Textiles,Guangzhou → Suez → Rotterdam,27,31,4,45056.68,2363,0.57,None,0,2040.61
+ORD-20240460,2024-11-29,Shenzhen ElectroParts Co.,China,Electronics,Helsinki → Stockholm → Hamburg,54,60,6,16943.1,1500,0.67,Customs Delay,0,1533.61
+ORD-20240461,2024-02-25,Istanbul Trading House,Turkey,Textiles,Mumbai → Felixstowe,40,40,0,186809.38,2829,0.3,None,1,11242.83
+ORD-20240462,2024-11-18,Istanbul Trading House,Turkey,Textiles,Shenzhen → Hamburg,39,51,12,4708.77,4293,0.78,Demand Surge,0,217.13
+ORD-20240463,2024-10-27,Bavaria Precision GmbH,Germany,Machinery,Shenzhen → Hamburg,25,29,4,72275.01,1048,1.01,Port Congestion,0,3733.75
+ORD-20240464,2024-08-20,Michigan Auto Components,USA,Automotive,Istanbul → Piraeus → Marseille,14,70,56,10661.62,2029,1.21,Geopolitical Tension,0,874.81
+ORD-20240465,2024-09-09,Tamil Nadu Textiles Ltd.,India,Textiles,Santos → Antwerp,50,50,0,6100.02,2689,1.32,None,1,495.14
+ORD-20240466,2024-06-21,Michigan Auto Components,USA,Automotive,Mumbai → Felixstowe,59,76,17,139046.28,4230,0.28,Port Congestion,0,9290.75
+ORD-20240467,2024-04-24,Michigan Auto Components,USA,Automotive,Ho Chi Minh → Singapore → Rotterdam,36,47,11,17657.47,540,0.18,Labor Strike,0,1572.07
+ORD-20240468,2024-12-12,Guangzhou Container Corp.,China,Logistics,Ho Chi Minh → Singapore → Rotterdam,58,66,8,9173.47,4825,0.71,Weather Disruption,0,310.97
+ORD-20240469,2024-12-12,Helsinki Nordic Parts Oy,Finland,Machinery,Tokyo → Long Beach,22,22,0,4633.03,4441,0.61,None,1,393.39
+ORD-20240470,2024-05-27,Shenzhen ElectroParts Co.,China,Electronics,Ho Chi Minh → Singapore → Rotterdam,50,50,0,14140.19,2035,0.0,None,1,1359.08
+ORD-20240471,2024-06-16,Helsinki Nordic Parts Oy,Finland,Machinery,Shenzhen → Hamburg,16,22,6,21189.55,4291,0.36,Customs Delay,0,874.78
+ORD-20240472,2024-06-01,Tamil Nadu Textiles Ltd.,India,Textiles,Shanghai → Rotterdam,58,62,4,115144.24,4490,1.31,Labor Strike,0,11831.71
+ORD-20240473,2024-11-24,Istanbul Trading House,Turkey,Textiles,Tokyo → Long Beach,14,18,4,3743.08,1512,0.82,Supplier Quality Issue,0,312.41
+ORD-20240474,2024-03-10,Osaka Advanced Materials,Japan,Electronics,Helsinki → Stockholm → Hamburg,45,45,0,43143.39,1083,0.39,None,1,3305.95
+ORD-20240475,2024-03-28,São Paulo Chemicals S.A.,Brazil,Chemicals,Shenzhen → Hamburg,22,23,1,15199.46,2718,0.75,None,1,1228.32
+ORD-20240476,2024-04-02,Bavaria Precision GmbH,Germany,Machinery,Shenzhen → Hamburg,26,42,16,73079.48,4762,0.97,Port Congestion,0,3877.4
+ORD-20240477,2024-10-24,Tamil Nadu Textiles Ltd.,India,Textiles,Busan → Los Angeles,26,33,7,16764.66,4137,0.81,Customs Delay,0,1529.66
+ORD-20240478,2024-04-12,Ho Chi Minh Manufacturing,Vietnam,Textiles,Ho Chi Minh → Singapore → Rotterdam,53,53,0,17270.91,228,0.43,None,1,1895.76
+ORD-20240479,2024-10-02,Istanbul Trading House,Turkey,Textiles,Shenzhen → Hamburg,57,60,3,41660.8,1179,1.61,Port Congestion,0,3972.36
+ORD-20240480,2024-04-08,Tamil Nadu Textiles Ltd.,India,Textiles,Helsinki → Stockholm → Hamburg,31,37,6,12068.53,1540,0.09,Customs Delay,0,930.56
+ORD-20240481,2024-11-19,Rotterdam Port Services,Netherlands,Logistics,Guangzhou → Suez → Rotterdam,28,28,0,5495.18,1217,0.31,None,1,287.77
+ORD-20240482,2024-03-23,Ho Chi Minh Manufacturing,Vietnam,Textiles,Santos → Antwerp,55,97,42,21120.32,2643,1.02,Regulatory Change,0,818.96
+ORD-20240483,2024-12-02,Michigan Auto Components,USA,Automotive,Guangzhou → Suez → Rotterdam,59,59,0,6275.28,3603,0.81,None,1,224.23
+ORD-20240484,2024-07-07,Helsinki Nordic Parts Oy,Finland,Machinery,Tokyo → Long Beach,27,33,6,93307.65,1861,1.19,Equipment Failure,0,5229.86
+ORD-20240485,2024-04-18,Michigan Auto Components,USA,Automotive,Ho Chi Minh → Singapore → Rotterdam,14,20,6,42789.0,3879,0.62,Demand Surge,0,2466.49
+ORD-20240486,2024-08-06,Guangzhou Container Corp.,China,Logistics,Shanghai → Rotterdam,29,29,0,13735.85,4988,1.35,None,1,908.78
+ORD-20240487,2024-07-05,Osaka Advanced Materials,Japan,Electronics,Guangzhou → Suez → Rotterdam,30,41,11,121631.92,421,0.72,Equipment Failure,0,8780.74
+ORD-20240488,2024-04-25,Shenzhen ElectroParts Co.,China,Electronics,Istanbul → Piraeus → Marseille,36,37,1,6030.86,3200,0.2,None,1,702.76
+ORD-20240489,2024-09-03,Bavaria Precision GmbH,Germany,Machinery,Santos → Antwerp,21,22,1,33199.36,1033,0.83,None,1,3970.4
+ORD-20240490,2024-09-25,São Paulo Chemicals S.A.,Brazil,Chemicals,Shanghai → Rotterdam,14,23,9,33426.59,938,0.62,Port Congestion,0,2394.46
+ORD-20240491,2024-02-07,Guangzhou Container Corp.,China,Logistics,Guangzhou → Suez → Rotterdam,27,27,0,17716.67,3689,0.75,None,1,1376.68
+ORD-20240492,2024-09-01,São Paulo Chemicals S.A.,Brazil,Chemicals,Busan → Los Angeles,35,45,10,8014.46,4993,1.0,Customs Delay,0,425.55
+ORD-20240493,2024-03-25,Bavaria Precision GmbH,Germany,Machinery,Santos → Antwerp,52,57,5,57057.27,1601,2.32,Supplier Quality Issue,0,3644.67
+ORD-20240494,2024-07-19,Osaka Advanced Materials,Japan,Electronics,Istanbul → Piraeus → Marseille,18,18,0,7084.73,2771,0.87,None,1,804.77
+ORD-20240495,2024-08-03,Shenzhen ElectroParts Co.,China,Electronics,Shanghai → Rotterdam,17,24,7,15582.9,2156,1.53,Labor Strike,0,622.6
+ORD-20240496,2024-11-13,São Paulo Chemicals S.A.,Brazil,Chemicals,Tokyo → Long Beach,29,49,20,58043.86,1129,0.45,Weather Disruption,0,4103.6
+ORD-20240497,2024-06-19,Shenzhen ElectroParts Co.,China,Electronics,Busan → Los Angeles,52,52,0,32008.64,3303,1.02,None,1,988.81
+ORD-20240498,2024-11-09,Seoul Semiconductor Inc.,South Korea,Electronics,Shenzhen → Hamburg,17,17,0,21735.23,4615,0.97,None,1,1431.87
+ORD-20240499,2024-11-29,Bavaria Precision GmbH,Germany,Machinery,Busan → Los Angeles,22,30,8,29590.81,2788,0.13,Port Congestion,0,2027.98
+ORD-20240500,2024-11-11,Istanbul Trading House,Turkey,Textiles,Ho Chi Minh → Singapore → Rotterdam,48,53,5,26680.6,3333,3.42,Supplier Quality Issue,0,2089.99
