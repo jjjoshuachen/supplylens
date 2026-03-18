@@ -1,4 +1,4 @@
-# 🔍 SupplyLens — AI-Powered Supply Chain Risk Intelligence
+# 🔍 SupplyLens — Supply Chain Risk Intelligence
 
 **供应链风险智能分析平台**
 
@@ -153,9 +153,9 @@ Users can also write custom scenarios in natural language.
 This project was built as a demonstration of combining traditional data analytics with modern LLM capabilities for business intelligence applications.
 
 **Author**: Joshua Chen (Junzhou Chen / 陈俊州)
-- 🎓 M.Sc. Information Processing Science (Business Analytics), University of Oulu, Finland
+- 🎓 M.Sc. Information Processing Science, University of Oulu, Finland
 - 💼 Former Supply Chain Analyst at COSCO Shipping, Guangzhou
-- 📧 [Your Email]
+- 📧 selinganitokg@outlook.com
 - 🔗 [LinkedIn](#) · [GitHub](#)
 
 ---
